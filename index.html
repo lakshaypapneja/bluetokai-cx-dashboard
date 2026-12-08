@@ -34,7 +34,7 @@
     <section class="section" aria-label="Network summary metrics">
       <div class="kpi-grid" id="kpi-grid">
         <div class="kpi-card"><div class="kpi-label">Cafes Covered</div><div class="kpi-value" id="kpi-cafes">—</div><div class="kpi-sub" id="kpi-cafes-sub"></div></div>
-        <div class="kpi-card"><div class="kpi-label">Reviews Collected</div><div class="kpi-value" id="kpi-reviews">—</div><div class="kpi-sub" id="kpi-reviews-sub"></div></div>
+        <div class="kpi-card"><div class="kpi-label">Most Recent Reviews Collected</div><div class="kpi-value" id="kpi-reviews">—</div><div class="kpi-sub" id="kpi-reviews-sub"></div></div>
         <div class="kpi-card"><div class="kpi-label">Avg Rating (Collected)</div><div class="kpi-value accent" id="kpi-avg">—</div><div class="kpi-sub" id="kpi-avg-sub"></div></div>
         <div class="kpi-card"><div class="kpi-label">1–2 Star Share</div><div class="kpi-value bad" id="kpi-neg">—</div><div class="kpi-sub" id="kpi-neg-sub"></div></div>
         <div class="kpi-card"><div class="kpi-label">Cafes Trending Down</div><div class="kpi-value" id="kpi-trend">—</div><div class="kpi-sub" id="kpi-trend-sub"></div></div>
@@ -183,12 +183,19 @@
       </div>
     </section>
 
-    <!-- 7. TOP 20 / BOTTOM 20 -->
+    <!-- 7. TOP 20 / BOTTOM 20 + UNDERPERFORMING CAFES SPOTLIGHT -->
     <section class="section" aria-label="Top 20 and Bottom 20 cafes">
       <div class="section-header">
         <h2>Top 20 &amp; Bottom 20 Cafes</h2>
         <p class="section-note" id="rank-rule-note"></p>
       </div>
+
+      <div class="card attention-card" style="margin-bottom: 18px;">
+        <h3>Cafes Underperforming in Recent Reviews &amp; Their Top Complaints</h3>
+        <p class="card-sub">Lowest-rated qualifying cafes (≥15 most recent reviews) and any cafe trending down over 90 days, with the top complaint themes mentioned in their negative reviews.</p>
+        <div class="attention-grid" id="attention-cafes-grid"></div>
+      </div>
+
       <div class="grid-2">
         <div class="card">
           <h3>Top 20 cafes (by average of collected reviews)</h3>
@@ -210,13 +217,13 @@
         </div>
         <div class="card">
           <h3>Bottom 20 cafes (by average of collected reviews)</h3>
-          <p class="card-sub">Lowest average collected ratings among cafes meeting the minimum sample size.</p>
+          <p class="card-sub">Lowest average collected ratings among cafes meeting the minimum sample size, with top negative themes.</p>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th>#</th>
-                  <th>Cafe</th>
+                  <th>Cafe &amp; Top Complaints</th>
                   <th class="num">Avg (Coll.)</th>
                   <th class="num">% 1–2★</th>
                   <th class="num">Collected / Shown</th>

@@ -622,7 +622,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ8-aTA81BGjkR92OC1ibLPj0",
@@ -647,7 +648,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJlSDp-f0TrjsR8dZAm2S84Io",
@@ -678,7 +680,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJD6u4CuEPrjsRmKxsojVOot8",
@@ -709,7 +712,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJv2zaEDLrDzkRp8GNhsgW5zg",
@@ -734,7 +738,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJHW0IKcPlDDkRvMkRVc0fqzI",
@@ -765,7 +770,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJCwhP8TIVrjsRRuGUjk_knJw",
@@ -806,7 +812,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJTTqNiYUbDTkRK8e88Aw4OuQ",
@@ -842,7 +849,8 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ6UGT6L11AjoRW-slyKF-r7w",
@@ -883,7 +891,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJsyvQ5n-35zsRSIPHhEMdx58",
@@ -908,7 +917,12 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": {
+        "quote": "Loved the coffee at Blue Tokai!",
+        "stars": 1,
+        "date": "2026-11-27"
+      }
     },
     {
       "place_id": "ChIJjTfRdNbBDDkR-K3Q3oOWj0M",
@@ -949,7 +963,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff is a bit forgetful.",
+        "stars": 2,
+        "date": "2026-12-03"
+      }
     },
     {
       "place_id": "ChIJo0UqiJPtDzkR7kbF2R6Txns",
@@ -974,7 +993,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJCSJobADdDDkRonjpdj1qVo4",
@@ -1015,7 +1035,12 @@
           "label": "Packaging / Online Order",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We have ordered food via Zomato today.",
+        "stars": 1,
+        "date": "2026-10-31"
+      }
     },
     {
       "place_id": "ChIJAaohXADrDzkRKQ25c8s58ig",
@@ -1051,7 +1076,12 @@
           "label": "Coffee Quality",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I grabbed a flat white and a coffee frappuccino the other day.",
+        "stars": 1,
+        "date": "2026-11-19"
+      }
     },
     {
       "place_id": "ChIJwS_U9DF3AjoRSc3__YBVBdU",
@@ -1092,7 +1122,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We were 2 people and as all the tables were occupied so I told the waitress that we…",
+        "stars": 1,
+        "date": "2026-10-19"
+      }
     },
     {
       "place_id": "ChIJMcvthuLvDDkRz3RU_xaXgyk",
@@ -1123,7 +1158,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJSSJ-9qntDzkRpEIM2WprTow",
@@ -1164,7 +1200,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Ordered the Super Veggie Sandwich, but honestly, it was really disgusting.",
+        "stars": 1,
+        "date": "2026-12-06"
+      }
     },
     {
       "place_id": "ChIJjYwzWQApCTkRQU2Ajo2Yc6g",
@@ -1205,7 +1246,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Not woth spending so much.",
+        "stars": 1,
+        "date": "2026-12-01"
+      }
     },
     {
       "place_id": "ChIJQ1jYMS8ZDTkRKv-ymsy5Wrw",
@@ -1246,7 +1292,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Suddenly they have made it pet unfriendly.",
+        "stars": 1,
+        "date": "2025-11-23"
+      }
     },
     {
       "place_id": "ChIJmfECtIPjDDkRaLeuhC2Or-E",
@@ -1287,7 +1338,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "THE BATHROOM HERE IS GROSS.",
+        "stars": 1,
+        "date": "2026-11-01"
+      }
     }
   ],
   "bottom20": [
@@ -1330,7 +1386,12 @@
           "label": "Staff Behaviour",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I went to blue tokai with a expectation of temporary relaxation and food.",
+        "stars": 1,
+        "date": "2026-12-05"
+      }
     },
     {
       "place_id": "ChIJx2MIS40DDTkRORsqu1V2OKY",
@@ -1371,7 +1432,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I never had such a worst coffee in my life we ordered cafe latte and vanilla latte blended…",
+        "stars": 1,
+        "date": "2026-12-02"
+      }
     },
     {
       "place_id": "ChIJXQdvRKO75zsRXAms-q-vKdU",
@@ -1412,7 +1478,12 @@
           "label": "Ambience / Seating",
           "count": 4
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Most of the things from the menu is unavailable idk why u even running the place if this…",
+        "stars": 1,
+        "date": "2026-06-13"
+      }
     },
     {
       "place_id": "ChIJD10c3tm35zsRNjm-2Wh314k",
@@ -1453,7 +1524,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Coffee is great but the staff needs to be trained.",
+        "stars": 2,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJG7f2CaIDDTkRL7zKdwHroCk",
@@ -1494,7 +1570,12 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff is delving in nightmare of origins",
+        "stars": 2,
+        "date": "2026-11-10"
+      }
     },
     {
       "place_id": "ChIJUcJC5ugFDTkRflBKsrztcak",
@@ -1535,7 +1616,12 @@
           "label": "Ambience / Seating",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "They have shared me this half portion saying we serve authentic food by weighing which is not even…",
+        "stars": 2,
+        "date": "2026-07-20"
+      }
     },
     {
       "place_id": "ChIJVw7WNgATrjsRoWzWQE_c7Eo",
@@ -1576,7 +1662,12 @@
           "label": "Staff Behaviour",
           "count": 5
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "My food had a cockroach/insect in it.",
+        "stars": 1,
+        "date": "2026-11-01"
+      }
     },
     {
       "place_id": "ChIJhXenHIKp5zsR-0Ot3y3gtCE",
@@ -1617,7 +1708,12 @@
           "label": "Pricing / Value",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Very bad experience we wait more than 20 minutes for espresso poor service",
+        "stars": 1,
+        "date": "2026-10-26"
+      }
     },
     {
       "place_id": "ChIJSSy6ACK35zsRiUPtR6RnPXA",
@@ -1648,7 +1744,8 @@
           "label": "Staff Behaviour",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJgypLvkAXrjsRdIvyeH9110g",
@@ -1689,7 +1786,12 @@
           "label": "Pricing / Value",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Very unhelpful and incompetent staff.",
+        "stars": 1,
+        "date": "2026-10-13"
+      }
     },
     {
       "place_id": "ChIJGXV0jQDjDDkRq_y02mpUpCQ",
@@ -1730,7 +1832,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Food is very average taste.",
+        "stars": 2,
+        "date": "2026-11-01"
+      }
     },
     {
       "place_id": "ChIJW7mwzRLiDDkRZPouj0tNbHE",
@@ -1771,7 +1878,12 @@
           "label": "Taste / Freshness",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Worse branch of Blue Tokai eve",
+        "stars": 1,
+        "date": "2026-11-15"
+      }
     },
     {
       "place_id": "ChIJj2y2OImv5zsRz33ZvK7pf3E",
@@ -1812,7 +1924,12 @@
           "label": "Food",
           "count": 4
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "On the 7th, Mocha was absolutely on par with the quality.",
+        "stars": 2,
+        "date": "2026-11-11"
+      }
     },
     {
       "place_id": "ChIJa0iR-SkdDTkRaNgadwUjAdE",
@@ -1848,7 +1965,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "One of the dullest and dirty blue tokai in Delhi ncr",
+        "stars": 2,
+        "date": "2026-10-25"
+      }
     },
     {
       "place_id": "ChIJlQuB5DjD5zsRFk4bLXC4mzY",
@@ -1889,7 +2011,12 @@
           "label": "Staff Behaviour",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Staff Very Disappointing Experience – Rude Staff at Blue Tokai, Belapur.",
+        "stars": 1,
+        "date": "2026-10-24"
+      }
     },
     {
       "place_id": "ChIJs4wBFwN3AjoR6hIpihpY0rE",
@@ -1930,7 +2057,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We love there food and staff behaviour.",
+        "stars": 1,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJeVL8GtLjDDkRYkzWfzhtOiA",
@@ -1971,7 +2103,12 @@
           "label": "Food",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Ordered baked bean and guac on toast through swiggy, it was smelling rancid and stale most likely it…",
+        "stars": 1,
+        "date": "2026-09-04"
+      }
     },
     {
       "place_id": "ChIJl24wX3rD5zsRBFqfRkXbxj8",
@@ -2012,7 +2149,12 @@
           "label": "Taste / Freshness",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "In one week twice received the wrong order.",
+        "stars": 1,
+        "date": "2026-11-17"
+      }
     },
     {
       "place_id": "ChIJGffAq8AXrjsRyxb1tosKssE",
@@ -2053,7 +2195,12 @@
           "label": "Ambience / Seating",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "but staff now music laughably loud.",
+        "stars": 1,
+        "date": "2026-11-05"
+      }
     },
     {
       "place_id": "ChIJEZcvFAC_wjsRtq8THS6nDWw",
@@ -2094,7 +2241,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     }
   ],
   "themes": [
@@ -2607,7 +2755,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "But I think there has been a change in the staff roll over the last 6 months and…",
+        "stars": 2,
+        "date": "2026-09-07"
+      }
     },
     {
       "place_id": "ChIJmwUFKqHvDzkR42KC6-642Dc",
@@ -2648,7 +2801,12 @@
           "label": "Food",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Nice place to enjoy coffee with friends or while working..",
+        "stars": 2,
+        "date": "2026-12-06"
+      }
     },
     {
       "place_id": "ChIJSSy6ACK35zsRiUPtR6RnPXA",
@@ -2679,7 +2837,8 @@
           "label": "Staff Behaviour",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJW7mwzRLiDDkRZPouj0tNbHE",
@@ -2720,7 +2879,12 @@
           "label": "Taste / Freshness",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Worse branch of Blue Tokai eve",
+        "stars": 1,
+        "date": "2026-11-15"
+      }
     },
     {
       "place_id": "ChIJa0iR-SkdDTkRaNgadwUjAdE",
@@ -2756,7 +2920,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "One of the dullest and dirty blue tokai in Delhi ncr",
+        "stars": 2,
+        "date": "2026-10-25"
+      }
     },
     {
       "place_id": "ChIJlWMXff0VrjsRjBmmWgHsTMA",
@@ -2792,7 +2961,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "If you're going to charge restaurant prices for a sandwich, at least make it look remotely close to…",
+        "stars": 1,
+        "date": "2026-11-12"
+      }
     },
     {
       "place_id": "ChIJo0UqiJPtDzkR7kbF2R6Txns",
@@ -2817,7 +2991,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJQ1jYMS8ZDTkRKv-ymsy5Wrw",
@@ -2858,7 +3033,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Suddenly they have made it pet unfriendly.",
+        "stars": 1,
+        "date": "2025-11-23"
+      }
     },
     {
       "place_id": "ChIJSSJ-9qntDzkRpEIM2WprTow",
@@ -2899,7 +3079,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Ordered the Super Veggie Sandwich, but honestly, it was really disgusting.",
+        "stars": 1,
+        "date": "2026-12-06"
+      }
     },
     {
       "place_id": "ChIJHW0IKcPlDDkRvMkRVc0fqzI",
@@ -2930,7 +3115,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJD10c3tm35zsRNjm-2Wh314k",
@@ -2971,7 +3157,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Coffee is great but the staff needs to be trained.",
+        "stars": 2,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJG7f2CaIDDTkRL7zKdwHroCk",
@@ -3012,7 +3203,12 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff is delving in nightmare of origins",
+        "stars": 2,
+        "date": "2026-11-10"
+      }
     },
     {
       "place_id": "ChIJI-8xL29xAjoR-NcNzjsfOrw",
@@ -3053,7 +3249,12 @@
           "label": "Staff Behaviour",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I went to blue tokai with a expectation of temporary relaxation and food.",
+        "stars": 1,
+        "date": "2026-12-05"
+      }
     },
     {
       "place_id": "ChIJs4wBFwN3AjoR6hIpihpY0rE",
@@ -3094,7 +3295,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We love there food and staff behaviour.",
+        "stars": 1,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJGXV0jQDjDDkRq_y02mpUpCQ",
@@ -3135,7 +3341,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Food is very average taste.",
+        "stars": 2,
+        "date": "2026-11-01"
+      }
     },
     {
       "place_id": "ChIJd7g4pRd1AjoR03qhh2meYyo",
@@ -3166,7 +3377,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Waited around one and half hour for one Turkish egg",
+        "stars": 1,
+        "date": "2026-11-29"
+      }
     },
     {
       "place_id": "ChIJ_68zJivBwjsRmUtUdpff2_M",
@@ -3197,7 +3413,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJHXU9n7sdDTkRtITuIDLGj1Y",
@@ -3238,7 +3455,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The food tasted absolutely STALE.",
+        "stars": 1,
+        "date": "2026-12-03"
+      }
     },
     {
       "place_id": "ChIJhRLztAbBwjsRM_KXnzpV1YE",
@@ -3274,7 +3496,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJETS_C0PvDzkRCOEwyFIlzVM",
@@ -3305,7 +3528,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ-So9AgCTDzkRn1v-hfQ0M30",
@@ -3336,7 +3560,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJI07gg0IVrjsRbzuWqyD8tjE",
@@ -3361,7 +3586,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJj__WsgB1AjoRlRj7BsOK_P4",
@@ -3386,7 +3612,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ75ndzEHjDDkR44wvQSmA5ms",
@@ -3427,7 +3654,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Blue Tokai hit a new low with this location.",
+        "stars": 1,
+        "date": "2026-11-05"
+      }
     },
     {
       "place_id": "ChIJZS9tf94YDTkR9vm6gSjCY9c",
@@ -3463,7 +3695,8 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJDeumXh91AjoR1l0R1Gx8qtg",
@@ -3504,7 +3737,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ8WxVQFx3AjoRD6QOjYcg0yE",
@@ -3545,7 +3779,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "A place for a coffee aficionado.",
+        "stars": 1,
+        "date": "2026-10-03"
+      }
     },
     {
       "place_id": "ChIJjYwzWQApCTkRQU2Ajo2Yc6g",
@@ -3586,7 +3825,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Not woth spending so much.",
+        "stars": 1,
+        "date": "2026-12-01"
+      }
     },
     {
       "place_id": "ChIJy5np9TIVrjsRfLd79GM13jo",
@@ -3627,7 +3871,12 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Had food poisoning after having food here (sandwich).",
+        "stars": 1,
+        "date": "2026-09-26"
+      }
     },
     {
       "place_id": "ChIJv2zaEDLrDzkRp8GNhsgW5zg",
@@ -3652,7 +3901,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJmfECtIPjDDkRaLeuhC2Or-E",
@@ -3693,7 +3943,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "THE BATHROOM HERE IS GROSS.",
+        "stars": 1,
+        "date": "2026-11-01"
+      }
     },
     {
       "place_id": "ChIJeZEBj3VxAjoRXWyJ76WcVOU",
@@ -3734,7 +3989,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Waited 45 minutes for a sandwich which never came .",
+        "stars": 1,
+        "date": "2026-10-12"
+      }
     },
     {
       "place_id": "ChIJR1JVJMzH5zsRzHGqdWNgXoM",
@@ -3775,7 +4035,12 @@
           "label": "Food",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Reached blue Tokai now & Board at the entrance shows 7:00 am opening!",
+        "stars": 1,
+        "date": "2026-09-20"
+      }
     },
     {
       "place_id": "ChIJAaohXADrDzkRKQ25c8s58ig",
@@ -3811,7 +4076,12 @@
           "label": "Coffee Quality",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I grabbed a flat white and a coffee frappuccino the other day.",
+        "stars": 1,
+        "date": "2026-11-19"
+      }
     },
     {
       "place_id": "ChIJlQgeUFtxAjoRbdufImbSDno",
@@ -3847,7 +4117,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJJfpFTBbJ5zsRo0Foj83ISn8",
@@ -3888,7 +4159,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Their coffee is supposed to be great so I went there tonight.",
+        "stars": 1,
+        "date": "2026-11-09"
+      }
     },
     {
       "place_id": "ChIJwS_U9DF3AjoRSc3__YBVBdU",
@@ -3929,7 +4205,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We were 2 people and as all the tables were occupied so I told the waitress that we…",
+        "stars": 1,
+        "date": "2026-10-19"
+      }
     },
     {
       "place_id": "ChIJg0tNbRKBGjkRYAKONNHMES8",
@@ -3970,7 +4251,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I font like the food.",
+        "stars": 1,
+        "date": "2026-04-17"
+      }
     },
     {
       "place_id": "ChIJ6z7R-0iBGjkR7432ZeqzITI",
@@ -4011,7 +4297,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Really disappointing breakfast experience at Blu takoi, BRS Nagar, Ludhiana.",
+        "stars": 2,
+        "date": "2026-10-02"
+      }
     },
     {
       "place_id": "ChIJD4vG_xnXCDkR8hHigzLfgk8",
@@ -4052,7 +4343,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I am very surprise today by your staff ..",
+        "stars": 1,
+        "date": "2026-12-04"
+      }
     },
     {
       "place_id": "ChIJlQuB5DjD5zsRFk4bLXC4mzY",
@@ -4093,7 +4389,12 @@
           "label": "Staff Behaviour",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Staff Very Disappointing Experience – Rude Staff at Blue Tokai, Belapur.",
+        "stars": 1,
+        "date": "2026-10-24"
+      }
     },
     {
       "place_id": "ChIJTaiLvL7rDzkRrTrNsZGTiIw",
@@ -4134,7 +4435,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJVXmScVTJ5zsRuoZHel6pVvc",
@@ -4165,7 +4467,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJD6u4CuEPrjsRmKxsojVOot8",
@@ -4196,7 +4499,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJfWmi5bNxAjoRumYTjl209-k",
@@ -4232,7 +4536,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJffs8bmgdDTkRITlcPSi10jA",
@@ -4273,7 +4578,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJV2LNKai75zsRBG2m0SnHxCY",
@@ -4314,7 +4620,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Absolutely love Blue Tokai but this has happened with me twice now.",
+        "stars": 1,
+        "date": "2026-08-13"
+      }
     },
     {
       "place_id": "ChIJvZQLMwC5wjsR5waJC8-eFyU",
@@ -4339,7 +4650,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ6ZadRCsXrjsROoq4qkDigYI",
@@ -4380,7 +4692,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Disappointing Billing Experience and Lack of Customer Support Visited Blue Tokai for a hot pour-over coffee.",
+        "stars": 1,
+        "date": "2026-09-25"
+      }
     },
     {
       "place_id": "ChIJAfBZ5r7JDzkRPHgM2jZG_Xo",
@@ -4405,7 +4722,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ5wGbOs_hDDkR3YNcDcjgQLQ",
@@ -4446,7 +4764,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJv76aBy7lDDkRilA-kMlhzUQ",
@@ -4487,7 +4806,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJl0B_picbDTkRzUhgcsD1C7M",
@@ -4518,7 +4838,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJP8hhvcLzDzkRXYwBzuOuBRo",
@@ -4543,7 +4864,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJw61DFgDDwjsRPbDsG9eYrzw",
@@ -4574,7 +4896,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We travelled nearly 40 kilometres specifically to visit this café, only to be met with an astonishingly discourteous…",
+        "stars": 1,
+        "date": "2026-09-09"
+      }
     },
     {
       "place_id": "ChIJcWFZGLux5zsRbKd4ys8p0k4",
@@ -4610,7 +4937,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJNW-zz68RrjsR3MnDM6_txHM",
@@ -4646,7 +4974,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The food was below par, compared to other blue tokai outlets.",
+        "stars": 2,
+        "date": "2026-07-04"
+      }
     },
     {
       "place_id": "ChIJfftO0Wa35zsRuYZFW6S0S0M",
@@ -4687,7 +5020,12 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Great hot chocolate, but terrible service.",
+        "stars": 1,
+        "date": "2026-08-03"
+      }
     },
     {
       "place_id": "ChIJN0PeHOrR5zsRMLBmqyQfdsw",
@@ -4718,7 +5056,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJoWFAjCDtDzkRWQLLoZjHSlE",
@@ -4743,7 +5082,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJeSRVPQApCTkRwl9x1ct7BOY",
@@ -4768,7 +5108,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ6UGT6L11AjoRW-slyKF-r7w",
@@ -4809,7 +5150,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJN0zV5SG35zsRlCzEJKhCK7w",
@@ -4850,7 +5192,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I like blue tokai , but the staff at this branch seemed too busy to attend to customers…",
+        "stars": 2,
+        "date": "2026-12-06"
+      }
     },
     {
       "place_id": "ChIJeVL8GtLjDDkRYkzWfzhtOiA",
@@ -4891,7 +5238,12 @@
           "label": "Food",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Ordered baked bean and guac on toast through swiggy, it was smelling rancid and stale most likely it…",
+        "stars": 1,
+        "date": "2026-09-04"
+      }
     },
     {
       "place_id": "ChIJlSDp-f0TrjsR8dZAm2S84Io",
@@ -4922,7 +5274,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJUcJC5ugFDTkRflBKsrztcak",
@@ -4963,7 +5316,12 @@
           "label": "Ambience / Seating",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "They have shared me this half portion saying we serve authentic food by weighing which is not even…",
+        "stars": 2,
+        "date": "2026-07-20"
+      }
     },
     {
       "place_id": "ChIJYV1XJv-55zsR-TOu3s0O2Vw",
@@ -5004,7 +5362,12 @@
           "label": "Service Speed",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I ordered pancakes, but received whatever these are instead.",
+        "stars": 1,
+        "date": "2026-09-02"
+      }
     },
     {
       "place_id": "ChIJ1chrOAAXDTkRRWbKQPK692c",
@@ -5045,7 +5408,12 @@
           "label": "Billing / Payment",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Every time I come here, either the wifi is not working, or the AC is being serviced/fixed during…",
+        "stars": 2,
+        "date": "2026-09-12"
+      }
     },
     {
       "place_id": "ChIJ0Wf_4TC35zsRdKRFQ5B-ZYI",
@@ -5086,7 +5454,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I had chicken pizza and classic cold coffee.",
+        "stars": 1,
+        "date": "2026-10-29"
+      }
     },
     {
       "place_id": "ChIJEZcvFAC_wjsRtq8THS6nDWw",
@@ -5127,7 +5500,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJsyvQ5n-35zsRSIPHhEMdx58",
@@ -5152,7 +5526,12 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": {
+        "quote": "Loved the coffee at Blue Tokai!",
+        "stars": 1,
+        "date": "2026-11-27"
+      }
     },
     {
       "place_id": "ChIJF_vrTgA_rjsRHRmLbVCjTAA",
@@ -5193,7 +5572,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The sourdough veggie sandwich tasted like rotten veggies in a dry stale bread , worst experience \udd2e.",
+        "stars": 1,
+        "date": "2026-12-03"
+      }
     },
     {
       "place_id": "ChIJjTfRdNbBDDkR-K3Q3oOWj0M",
@@ -5234,7 +5618,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff is a bit forgetful.",
+        "stars": 2,
+        "date": "2026-12-03"
+      }
     },
     {
       "place_id": "ChIJl24wX3rD5zsRBFqfRkXbxj8",
@@ -5275,7 +5664,12 @@
           "label": "Taste / Freshness",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "In one week twice received the wrong order.",
+        "stars": 1,
+        "date": "2026-11-17"
+      }
     },
     {
       "place_id": "ChIJVw7WNgATrjsRoWzWQE_c7Eo",
@@ -5316,7 +5710,12 @@
           "label": "Staff Behaviour",
           "count": 5
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "My food had a cockroach/insect in it.",
+        "stars": 1,
+        "date": "2026-11-01"
+      }
     },
     {
       "place_id": "ChIJBUWSxr7rwjsRj_vl04tmlJw",
@@ -5341,7 +5740,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ_xOtZNYVrjsRwT6S5amoF98",
@@ -5382,7 +5782,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJGffAq8AXrjsRyxb1tosKssE",
@@ -5423,7 +5824,12 @@
           "label": "Ambience / Seating",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "but staff now music laughably loud.",
+        "stars": 1,
+        "date": "2026-11-05"
+      }
     },
     {
       "place_id": "ChIJj0hvsIb7DDkRmaR1pDp3Mnk",
@@ -5464,7 +5870,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We feel like we wasted ₹1k coming here, and honestly there's way better coffee outlets that could justify…",
+        "stars": 1,
+        "date": "2025-12-29"
+      }
     },
     {
       "place_id": "ChIJi2N6JOTrwjsRcLSkiz-85Vc",
@@ -5505,7 +5916,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJCwhP8TIVrjsRRuGUjk_knJw",
@@ -5546,7 +5958,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJCSJobADdDDkRonjpdj1qVo4",
@@ -5587,7 +6000,12 @@
           "label": "Packaging / Online Order",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We have ordered food via Zomato today.",
+        "stars": 1,
+        "date": "2026-10-31"
+      }
     },
     {
       "place_id": "ChIJgypLvkAXrjsRdIvyeH9110g",
@@ -5628,7 +6046,12 @@
           "label": "Pricing / Value",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Very unhelpful and incompetent staff.",
+        "stars": 1,
+        "date": "2026-10-13"
+      }
     },
     {
       "place_id": "ChIJ8-aTA81BGjkR92OC1ibLPj0",
@@ -5653,7 +6076,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJywSpTAnBwjsRO1MRw0CArLc",
@@ -5694,7 +6118,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Disappointing experience at Blue Tokai.",
+        "stars": 1,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJs1cLU5PlDDkRr2EWd7Nbcfw",
@@ -5719,7 +6148,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ0dHgVwAVrjsRdRG_TOgZ3MM",
@@ -5760,7 +6190,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I ordered the Smoked Chicken Ham & Egg Sourdough Sandwich, and it was a very disappointing experience.",
+        "stars": 1,
+        "date": "2026-06-13"
+      }
     },
     {
       "place_id": "ChIJ5_VIVwBxdDkRbCGhu3JzF3w",
@@ -5785,7 +6220,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ2-vDI1S35zsRapbi60wpHwo",
@@ -5826,7 +6262,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJFfL_Kwq7wjsROPWQcgT1qXw",
@@ -5857,7 +6294,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJZYbjdQDrwjsR803u_1O9-BQ",
@@ -5888,7 +6326,8 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJIblSqfEXDTkR-llrohel7AU",
@@ -5913,7 +6352,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ-9kX1xdzAjoRiF958z7TYps",
@@ -5938,7 +6378,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJUQvIfqq5wjsRU7bwjKlLPGE",
@@ -5963,7 +6404,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJmdA4ezTJ5zsRxE-I_3Ubkz0",
@@ -5988,7 +6430,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJYZnt5j4dDTkRCEAWtGV-ydY",
@@ -6024,7 +6467,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Even after asking to clean the table multiple times, the table wasn’t cleaned.",
+        "stars": 1,
+        "date": "2026-11-07"
+      }
     },
     {
       "place_id": "ChIJacNa-gvxDDkRbCbzFSSC4Dc",
@@ -6055,7 +6503,8 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJMcvthuLvDDkRz3RU_xaXgyk",
@@ -6086,7 +6535,8 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJTTqNiYUbDTkRK8e88Aw4OuQ",
@@ -6122,7 +6572,8 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJPSKgrFzJ5zsRtuFPaFNOg5U",
@@ -6163,7 +6614,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Do not try the pancakes they are pretty shit.",
+        "stars": 2,
+        "date": "2026-11-25"
+      }
     },
     {
       "place_id": "ChIJo74Ja4Q9rjsRUWsMFPBT9jo",
@@ -6188,7 +6644,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJhXenHIKp5zsR-0Ot3y3gtCE",
@@ -6229,7 +6686,12 @@
           "label": "Pricing / Value",
           "count": 3
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Very bad experience we wait more than 20 minutes for espresso poor service",
+        "stars": 1,
+        "date": "2026-10-26"
+      }
     },
     {
       "place_id": "ChIJXQdvRKO75zsRXAms-q-vKdU",
@@ -6270,7 +6732,12 @@
           "label": "Ambience / Seating",
           "count": 4
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Most of the things from the menu is unavailable idk why u even running the place if this…",
+        "stars": 1,
+        "date": "2026-06-13"
+      }
     },
     {
       "place_id": "ChIJx2MIS40DDTkRORsqu1V2OKY",
@@ -6311,7 +6778,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I never had such a worst coffee in my life we ordered cafe latte and vanilla latte blended…",
+        "stars": 1,
+        "date": "2026-12-02"
+      }
     },
     {
       "place_id": "ChIJj2y2OImv5zsRz33ZvK7pf3E",
@@ -6352,7 +6824,12 @@
           "label": "Food",
           "count": 4
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "On the 7th, Mocha was absolutely on par with the quality.",
+        "stars": 2,
+        "date": "2026-11-11"
+      }
     },
     {
       "place_id": "ChIJg3NJ-1cDDTkR3lSwu1i_eOw",
@@ -6393,7 +6870,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Extremely Unhygienic Experience at Blue Tokai Coffee Roasters, Wakad, Pune Very disappointing experience.",
+        "stars": 1,
+        "date": "2026-10-13"
+      }
     },
     {
       "place_id": "ChIJCWjQX7YjDTkR5yWsSwcxgfU",
@@ -6434,7 +6916,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJIWAVKwYjDTkR9KH_V1kbK6Y",
@@ -6475,7 +6958,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Suggestion - A good bread, smoked chicken and scrambled eggs, if something on side can be given to…",
+        "stars": 1,
+        "date": "2026-06-28"
+      }
     },
     {
       "place_id": "ChIJI_0wOgvBwjsR38LU44Hg5sw",
@@ -6506,7 +6994,8 @@
           "label": "Billing / Payment",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJeXoEJwBrrjsRCp-1acF7Cmw",
@@ -6537,7 +7026,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJF9MsEoqx5zsRsl4IObGySiA",
@@ -6573,7 +7063,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJP_rbc7t3AjoRHz1z9f1l6d4",
@@ -6604,7 +7095,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJIQfLW_39DDkRoOtOI7o5QOo",
@@ -6635,7 +7127,8 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJgVioCOoZDTkRCsCBnlyy_Ug",
@@ -6660,7 +7153,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJRSb9WwBxAjoRQJ55neh4mKw",
@@ -6701,7 +7195,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "This is the worst blue tokai branch ever.",
+        "stars": 1,
+        "date": "2026-07-03"
+      }
     },
     {
       "place_id": "ChIJWdVEWBwZDTkRZx-pKLYnAE4",
@@ -6726,7 +7225,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJFduOVkARrjsR1Rnq5RZUX7o",
@@ -6762,7 +7262,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJbQ6SnVAjDTkRoZfLMrq3gQ4",
@@ -6793,7 +7294,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I recently visited Blue Tokai with high hopes, but unfortunately, my experience left much to be desired, particularly…",
+        "stars": 2,
+        "date": "2023-06-08"
+      }
     },
     {
       "place_id": "ChIJd8qBWAC5wjsR0ZDfeMZKACo",
@@ -6818,7 +7324,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJJfAXQcTjDDkRFWyMill5mHA",
@@ -6854,7 +7361,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ829PVQLnDDkR_LsfmoaEDrk",
@@ -6890,7 +7398,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "IF YOU ARE INTRODUCING NEW ITEMS ON THE MENU, AT THE LEAST KEEP IT FRESH.",
+        "stars": 1,
+        "date": "2026-05-19"
+      }
     },
     {
       "place_id": "ChIJf81hr6EZrjsRFdnfkDucks4",
@@ -6926,7 +7439,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ0bc_sE3jDDkR_7CPIcqaGSA",
@@ -6967,7 +7481,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The AC was not working at the lower level.",
+        "stars": 1,
+        "date": "2026-10-16"
+      }
     },
     {
       "place_id": "ChIJBeVFmMMjDTkR_E3ck-NBgJ4",
@@ -6992,7 +7511,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJCzGgySDpDDkR6Ard3rW2UPU",
@@ -7017,7 +7537,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ9bIIFAC35zsRhI45xDiCT14",
@@ -7053,7 +7574,8 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJtaAZ7uXlDDkRlxOX0DUXomg",
@@ -7094,7 +7616,12 @@
           "label": "Wi-Fi / Work-Friendliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Instead of accommodating the new customers around the existing seating, the waiter asked me to move to a…",
+        "stars": 1,
+        "date": "2026-09-22"
+      }
     },
     {
       "place_id": "ChIJndAgQl_jDDkRcaGGh5NGhQM",
@@ -7125,7 +7652,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJU7yi2ePP5zsRJyNGaU0VUKw",
@@ -7156,7 +7684,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "As a Jain customer, I would like to suggest one improvement - currently there is not a single…",
+        "stars": 2,
+        "date": "2026-11-14"
+      }
     },
     {
       "place_id": "ChIJrbr_ng49rjsRTiWF1dj7F5Y",
@@ -7181,7 +7714,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJAfeHIwDJ5zsRsbWcnDublOQ",
@@ -7212,7 +7746,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJta3vD7vrDDkRIVPlfm7DT2o",
@@ -7237,7 +7772,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJXahQnB655zsRtrPWBBETnk0",
@@ -7278,7 +7814,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ3_mPQ9p3AjoRMztJb4-8cI4",
@@ -7303,7 +7840,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ3W9qI2gTrjsRNeUeZKrRmIU",
@@ -7339,7 +7877,12 @@
           "label": "Taste / Freshness",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Pathetic food, chicken in grilled chicken sandwich was stale",
+        "stars": 1,
+        "date": "2026-09-12"
+      }
     },
     {
       "place_id": "ChIJY4BnEmUZDTkRK7PLwZmsKjY",
@@ -7375,7 +7918,8 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJQ-NoQ2bP5zsRsWfanwq4feU",
@@ -7416,7 +7960,12 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I come in regularly, order food or coffee, and usually spend up to two hours working.",
+        "stars": 1,
+        "date": "2026-12-02"
+      }
     },
     {
       "place_id": "ChIJLUCqEX8ZDTkRL-5OdTq6GVk",
@@ -7452,7 +8001,8 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJoak5OC2VyzsR4NNMU0yGPuA",
@@ -7477,7 +8027,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ8_Q6bwDP5zsReDnK2mUHrU0",
@@ -7508,7 +8059,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Blue tokai should actually work on the matcha they serve.",
+        "stars": 2,
+        "date": "2026-07-26"
+      }
     },
     {
       "place_id": "ChIJz822dQDjDDkR8UNQdCkce1Q",
@@ -7533,7 +8089,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJX1GmVQCVyzsRNv1IpRqzZHA",
@@ -7574,7 +8131,12 @@
           "label": "Billing / Payment",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Arguably amongst the worst café food I've ever ended up ordering in Hyderabad.",
+        "stars": 1,
+        "date": "2025-09-30"
+      }
     },
     {
       "place_id": "ChIJ1U_NiAPhDDkRSjkKTKcv2MY",
@@ -7615,7 +8177,12 @@
           "label": "Wi-Fi / Work-Friendliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Day by day this cafe is going to the drain .",
+        "stars": 1,
+        "date": "2026-11-22"
+      }
     },
     {
       "place_id": "ChIJmxbx4a7R5zsRCp6WeAnmSvk",
@@ -7640,7 +8207,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJAXFVhy3J5zsRIui15i7MCuI",
@@ -7665,7 +8233,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJBfayvrR1AjoR87nHZzYGYjw",
@@ -7690,7 +8259,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJx0qgDkvBwjsR65Epkb-72gw",
@@ -7715,7 +8285,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJaegK7wGbyzsRV4mhg4mPQ6E",
@@ -7756,7 +8327,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The smoked chicken on sourdough lacked freshness nor was there any taste.",
+        "stars": 2,
+        "date": "2026-09-06"
+      }
     },
     {
       "place_id": "ChIJ20-Gke7H5zsRTHpPVs8tn0Y",
@@ -7797,7 +8373,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJSVoxLe65wjsRIx7VHRz-gAc",
@@ -7822,7 +8399,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJeQk9QzrnDDkRB0OcReY6rYU",
@@ -7847,7 +8425,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJc0xvDgDB5zsRNNJ3LNoGb9U",
@@ -7878,7 +8457,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJZz-6IlUXrjsRi1si_Ivx9zk",
@@ -7919,7 +8499,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJveAqRwABDTkRDbBsWtlRXHc",
@@ -7960,7 +8541,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ1YN-uEojDTkRMT8lIkjqwB0",
@@ -7991,7 +8573,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJi7o538HH5zsRHY6IeMsuAyI",
@@ -8016,7 +8599,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJS3YgIIWTyzsRGqF46E808f4",
@@ -8041,7 +8625,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJYRtF6kL9DDkRbNJthPknNHU",
@@ -8072,7 +8657,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJeUd4P0CTyzsRsU4lbgbvoAk",
@@ -8113,7 +8699,8 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJZQ64hx_vDDkRsDa4v78CbA8",
@@ -8138,7 +8725,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJFSN05AoTrjsR0PTHn-vlsXo",
@@ -8163,7 +8751,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJURezQAC_wjsRVX3Enl8G0kY",
@@ -8204,7 +8793,8 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJd_uQUDbJ5zsRSI8H7wbTPuM",
@@ -8229,7 +8819,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJh9TQALLhDDkRzf0X6WoSNBY",
@@ -8260,7 +8851,8 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ2yLQYrXH5zsR_0cdhvuB9H8",
@@ -8296,7 +8888,8 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJbRVeNwCRyzsR-UrNQTfQswM",
@@ -8337,7 +8930,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Unfortunately, this café was quite disappointing, especially when it came to the food.",
+        "stars": 2,
+        "date": "2026-08-25"
+      }
     },
     {
       "place_id": "ChIJK0enpsOXyzsRM6b7wYcMiTM",
@@ -8362,7 +8960,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ_2yXp7QjDTkRalRcXyTMOP4",
@@ -8387,7 +8986,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJEbRzqUndDDkRMmK8eNvVlhE",
@@ -8423,7 +9023,12 @@
           "label": "Packaging / Online Order",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I got a coffee and a sandwich and some pancakes this morning.",
+        "stars": 1,
+        "date": "2026-11-19"
+      }
     },
     {
       "place_id": "ChIJYaByXLsDDTkRGny_xDOIybI",
@@ -8464,7 +9069,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff was good, but the food quality really needs improvement.",
+        "stars": 1,
+        "date": "2026-08-14"
+      }
     },
     {
       "place_id": "ChIJy3xHW_sbDTkRkEABkLd_tAo",
@@ -8489,7 +9099,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJzf6vbjPD5zsRBszZQ4ohfoE",
@@ -8530,7 +9141,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJg7vRiG-5wjsR5pQE5MQgwg4",
@@ -8555,7 +9167,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJnT0EAQAZDTkRQp4YxfSAgPA",
@@ -8580,7 +9193,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ2-p0UrkZDTkRT0x6scYTtHI",
@@ -8621,7 +9235,12 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I ordered the scrambled eggs with mushrooms on sourdough expecting a classic dish, but it was far from…",
+        "stars": 1,
+        "date": "2026-07-26"
+      }
     },
     {
       "place_id": "ChIJc9qgPnbjDDkRRVGTrBe-uoc",
@@ -8646,7 +9265,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJafRXf3O55zsRRz4oWbQOnCA",
@@ -8671,7 +9291,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJcVOpVsm55zsR6-vH5ePZLS4",
@@ -8712,7 +9333,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJMY8-uvc9DTkRlClwDeSf7VM",
@@ -8737,7 +9359,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ22fNU5G7wjsRAgXtKptw6jM",
@@ -8762,7 +9385,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJGz-COZHBDDkRxQtNjTxt3D8",
@@ -8787,7 +9411,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJkWcP8egVrjsRdTLPayE8Uvk",
@@ -8828,7 +9453,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "We just ordered spanish latte and a mocha take away.",
+        "stars": 1,
+        "date": "2026-11-29"
+      }
     },
     {
       "place_id": "ChIJWRJbjzK55zsRhkw7-thYi0c",
@@ -8853,7 +9483,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ00OtLwA9DTkRMWImRt45IA0",
@@ -8878,7 +9509,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJbbyMtr_hDDkR-VoXhx9ZUZw",
@@ -8919,7 +9551,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Come here to get FOOD POISONING !!!",
+        "stars": 1,
+        "date": "2025-12-10"
+      }
     },
     {
       "place_id": "ChIJq1kIqtLBwjsRi1IGuycSYJ4",
@@ -8950,7 +9587,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJV7aL1nQdDTkRvGD4rnsLvu0",
@@ -8991,7 +9629,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I had a bad experience before also with the staff attitude but left it as one officer time.",
+        "stars": 1,
+        "date": "2026-10-21"
+      }
     },
     {
       "place_id": "ChIJ9VeYSwDJ5zsR7OpRIAdKQ50",
@@ -9022,7 +9665,8 @@
           "label": "Noise",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJDUZ-bjgVrjsRXhkrZ7fIF18",
@@ -9063,7 +9707,12 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Great Coffee, But Hospitality Needs Serious Improvement!",
+        "stars": 1,
+        "date": "2026-11-10"
+      }
     },
     {
       "place_id": "ChIJrzAT0xsDDTkRSNDNxIw1cZg",
@@ -9104,7 +9753,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJxzLdeADP5zsR9YMDXERaYnk",
@@ -9129,7 +9779,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJs6tyk7kfDTkRrtTcw5SCzCs",
@@ -9170,7 +9821,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Horrible food after eating mushroom cream croissant my head started spinning.",
+        "stars": 1,
+        "date": "2026-10-20"
+      }
     },
     {
       "place_id": "ChIJkY_qdxg9DTkRglRPOhafhpU",
@@ -9201,7 +9857,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJfzW1C0QTrjsRIgxneT-0ljc",
@@ -9232,7 +9889,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJO4kwvd3vDDkRRIiY9xaGZJM",
@@ -9257,7 +9915,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJgbslGwDjDDkRCFzD91OUCxE",
@@ -9288,7 +9947,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJcS-NjhkjDTkRwJyTn2kBjkc",
@@ -9329,7 +9989,12 @@
           "label": "Coffee Quality",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Disappointing Experience at Blue Tokai Extremely slow service, and the quality of both food and coffee was below…",
+        "stars": 1,
+        "date": "2026-12-03"
+      }
     },
     {
       "place_id": "ChIJX8qAwBiTyzsR1WiJ2-Fywp0",
@@ -9370,7 +10035,8 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ48DaCAAfDTkRMEEuB4X4bMY",
@@ -9395,7 +10061,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJj3H3M9vjDDkR4AVnof58qdA",
@@ -9436,7 +10103,8 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJlzFCSiIjDTkRhswoW1NP8SA",
@@ -9461,7 +10129,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ4y7hh9DXDzkRnIelVk3lT2U",
@@ -9486,7 +10155,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJJ43yU4S7wjsR-VnQTmfHEww",
@@ -9517,7 +10187,8 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJE-PQsI8ZDTkRpXvBdVg_feU",
@@ -9553,7 +10224,8 @@
           "label": "Ambience / Seating",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJUwqMMYkBDTkR5pmcytBGUvg",
@@ -9584,7 +10256,8 @@
           "label": "Pricing / Value",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJz5CbWwADDTkR8ND_PmFY-g4",
@@ -9625,7 +10298,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Came here just to have a hot chocolate and waited for almost 20 minutes.",
+        "stars": 1,
+        "date": "2026-10-30"
+      }
     },
     {
       "place_id": "ChIJ9-SSUja35zsRJVRZqTwQ8So",
@@ -9650,7 +10328,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJH2M5q4IdrjsRXTT2OuPcCb4",
@@ -9675,7 +10354,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJoa_chO7jDDkRkdRA0B6k-qI",
@@ -9716,7 +10396,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Really disappointed with the food.",
+        "stars": 1,
+        "date": "2026-09-06"
+      }
     },
     {
       "place_id": "ChIJ0Q5z2OAfDTkRno2_coUWHxI",
@@ -9741,7 +10426,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ8RhvhnkdDTkRSaWmKbZQWsw",
@@ -9777,7 +10463,8 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ7dj_cewDDTkRLbl-6zBuaX8",
@@ -9802,7 +10489,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJm_H_pmoVrjsR3HZ4ZOn4j_0",
@@ -9843,7 +10531,12 @@
           "label": "Service Speed",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Didn’t like the food at all, taste is like so bland.",
+        "stars": 1,
+        "date": "2026-10-31"
+      }
     },
     {
       "place_id": "ChIJTdC8xs0fDTkRojBeJTmT1Ww",
@@ -9868,7 +10561,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJu8-j6O_J5zsRa4psgDY6bUg",
@@ -9893,7 +10587,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJSdDgY1AZDTkRkrWJJw3XwkA",
@@ -9918,7 +10613,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ2_5_E7TP5zsRbq6KWJKRpWI",
@@ -9949,7 +10645,12 @@
           "label": "Ambience / Seating",
           "count": 2
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "So this cafe is placed inside the ground floor lobby area of One international centre.",
+        "stars": 1,
+        "date": "2026-06-02"
+      }
     },
     {
       "place_id": "ChIJ-0XSP4LZDDkRfD6EE9vHy2E",
@@ -9974,7 +10675,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJAxvDb6rnDDkRqS44ap4pJB8",
@@ -10015,7 +10717,12 @@
           "label": "Food",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Decent food but expect half of the items in menu missing/ unavailable.",
+        "stars": 2,
+        "date": "2026-11-29"
+      }
     },
     {
       "place_id": "ChIJQ6lfFgDBwjsRqbDBSoigH8Y",
@@ -10056,7 +10763,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I ordered Hot chocolate yesterday.",
+        "stars": 2,
+        "date": "2025-06-02"
+      }
     },
     {
       "place_id": "ChIJvSLK-VPjDDkRJokdSa3Jwjo",
@@ -10092,7 +10804,12 @@
           "label": "Staff Behaviour",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Using lift and use restroom is not easily accessible It was really an embarrassing moment for me when…",
+        "stars": 1,
+        "date": "2026-07-17"
+      }
     },
     {
       "place_id": "ChIJ-dpl9v8ZDTkRx_HiWEih6GE",
@@ -10117,7 +10834,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJz8yipYwDDTkRJy8k4pFSpAw",
@@ -10158,7 +10876,12 @@
           "label": "Wi-Fi / Work-Friendliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I had recently ordered a tomato pesto and feta croissant sandwich and this is what I received.",
+        "stars": 1,
+        "date": "2026-10-23"
+      }
     },
     {
       "place_id": "ChIJgV0NtoXnDDkRBlDZ69XZBmg",
@@ -10199,7 +10922,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "It was very hot in the cafe AC was not on, ordered cold coffee, tasted really bad felt…",
+        "stars": 2,
+        "date": "2026-09-20"
+      }
     },
     {
       "place_id": "ChIJr9Pf17rP5zsREYBXXWlOudc",
@@ -10240,7 +10968,12 @@
           "label": "Cleanliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I thought maybe they were short on staff that day would be a possible reason.",
+        "stars": 2,
+        "date": "2026-08-22"
+      }
     },
     {
       "place_id": "ChIJFWuhooTvDDkR-hu2K2ojSJM",
@@ -10265,7 +10998,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ5TUJQQCTyzsRyfEWaI1UTrA",
@@ -10290,7 +11024,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJC7a4NMMfDTkRUGoLEziAbfM",
@@ -10331,7 +11066,12 @@
           "label": "Wi-Fi / Work-Friendliness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Barista overcharged me and didn't provide my receipt, probably either to take her own tip or take the…",
+        "stars": 1,
+        "date": "2025-03-26"
+      }
     },
     {
       "place_id": "ChIJvbYSagAdDTkRUL-F-ll9Ryw",
@@ -10367,7 +11107,8 @@
           "label": "Billing / Payment",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJ_ZukjI7vDDkRQYNotwG-4uQ",
@@ -10392,7 +11133,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJz2EvTlztyzsR4q5NlMx9wQY",
@@ -10433,7 +11175,12 @@
           "label": "Taste / Freshness",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "Food: How dare you for charging us premium and serving stale food?",
+        "stars": 1,
+        "date": "2026-11-28"
+      }
     },
     {
       "place_id": "ChIJw3RwY1sXrjsRcsQMe4AA1bY",
@@ -10458,7 +11205,12 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": {
+        "quote": "Request to either mark the store closed/opening soon or answer the listed phone.",
+        "stars": 1,
+        "date": "2026-10-15"
+      }
     },
     {
       "place_id": "ChIJt9S3YMyRyzsRsNH4hniUdaM",
@@ -10499,7 +11251,12 @@
           "label": "Service Speed",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "The staff has been a disappointment though.",
+        "stars": 1,
+        "date": "2026-09-13"
+      }
     },
     {
       "place_id": "ChIJgXh37IzDwjsRTJ5f8YROrsE",
@@ -10524,7 +11281,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJqXwMeDMZDTkRBeSR-_OuURc",
@@ -10549,7 +11307,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJdSVbAlIZrjsRl2eR6Ok80tw",
@@ -10580,7 +11339,12 @@
           "label": "Parking / Location",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "There is no coffee shop at this location.",
+        "stars": 1,
+        "date": "2026-11-10"
+      }
     },
     {
       "place_id": "ChIJZ7htVwDjmzkRtDXtmO8XjCk",
@@ -10605,7 +11369,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJX1VTJmDlDDkRpqmxxGZKHUs",
@@ -10630,7 +11395,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJHwAiOOy9yzsR_ehYf6e-7-g",
@@ -10661,7 +11427,12 @@
           "label": "Coffee Quality",
           "count": 1
         }
-      ]
+      ],
+      "sample_negative_quote": {
+        "quote": "I ordered my usual Vietnamese iced coffee and the only way I can describe the coffee was \"liquid…",
+        "stars": 1,
+        "date": "2026-07-18"
+      }
     },
     {
       "place_id": "ChIJDWOpZP_jmzkRb4YKhowLXkU",
@@ -10686,7 +11457,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJRzC8QEHR5zsRMYy_zIaBFOE",
@@ -10711,7 +11483,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJAeBDpeLDwjsRzHsXMzjY484",
@@ -10736,7 +11509,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJhXbJ0TW_wjsRAWpXzAtaBY8",
@@ -10761,7 +11535,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJs3Og3s8NrjsRKxN6CawnKig",
@@ -10786,7 +11561,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     },
     {
       "place_id": "ChIJQa_nulebyzsRcROoCfw_lRY",
@@ -10811,7 +11587,8 @@
       "trend_eligible": false,
       "trend_delta": null,
       "trending_down": false,
-      "top_negative_themes": []
+      "top_negative_themes": [],
+      "sample_negative_quote": null
     }
   ]
 }

@@ -161,6 +161,18 @@ function main() {
       .slice(0, 3)
       .map(([theme, count]) => ({ theme, label: THEME_LABELS[theme] || theme, count }));
 
+    // One short anonymized 1-2 star quote for cafes with negative reviews
+    let sampleNegativeQuote = null;
+    for (const r of txtRevs) {
+      if (r.stars > 2) continue;
+      const primaryNegTheme = (r.tags || []).find((t) => t.sentiment === 'negative')?.theme || topNegativeThemes[0]?.theme || 'coffee quality';
+      const q = makeShortAnonymizedQuote(r.text, primaryNegTheme, 18);
+      if (q) {
+        sampleNegativeQuote = { quote: q, stars: r.stars, date: r.published_date };
+        break;
+      }
+    }
+
     return {
       place_id: c.place_id,
       name: c.name,
@@ -185,6 +197,7 @@ function main() {
       trend_delta: trendDelta,
       trending_down: trendingDown,
       top_negative_themes: topNegativeThemes,
+      sample_negative_quote: sampleNegativeQuote,
     };
   });
 

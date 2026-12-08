@@ -63,7 +63,7 @@
     document.getElementById('kpi-cafes-sub').textContent = `${fmtInt(network.cafes_found)} cafes found across ${data.city_view.length} cities`;
 
     document.getElementById('kpi-reviews').textContent = fmtInt(network.reviews_collected);
-    document.getElementById('kpi-reviews-sub').textContent = `Collected ${fmtInt(network.reviews_collected)} of ${fmtInt(network.total_google_reviews_shown)} shown on Google`;
+    document.getElementById('kpi-reviews-sub').textContent = `Last ${fmtInt(network.reviews_collected)} most recently posted reviews (of ${fmtInt(network.total_google_reviews_shown)} shown on Google)`;
 
     document.getElementById('kpi-avg').textContent = fmtRating(network.avg_rating_collected);
     document.getElementById('kpi-avg-sub').textContent = 'Average of collected reviews (not true rating)';
@@ -79,13 +79,13 @@
     const { meta, network } = data;
     document.getElementById('wc-cafes').textContent = fmtInt(network.cafes_found);
     document.getElementById('wc-collected').textContent = `${fmtInt(network.reviews_collected)} of ${fmtInt(network.total_google_reviews_shown)}`;
-    document.getElementById('wc-collected-label').textContent = 'Reviews collected of total shown on Google';
+    document.getElementById('wc-collected-label').textContent = 'Most recently posted reviews collected (of total shown on Google)';
     document.getElementById('wc-text').textContent = fmtInt(network.reviews_with_text);
     document.getElementById('wc-text-label').textContent = `Reviews with text (${fmtInt(network.reviews_theme_tagged)} theme-tagged)`;
     document.getElementById('wc-rating-only').textContent = fmtInt(network.reviews_rating_only);
 
     document.getElementById('wc-caveat').innerHTML =
-      `Collection ran on <strong>${esc(meta.run_date)}</strong> covering public Google Maps reviews dated <strong>${esc(meta.date_range.earliest_review)}</strong> to <strong>${esc(meta.date_range.latest_review)}</strong>. ` +
+      `These <strong>${fmtInt(network.reviews_collected)} reviews are the most recently added public Google Maps reviews</strong> per cafe (pulled newest-first on <strong>${esc(meta.run_date)}</strong>, spanning <strong>${esc(meta.date_range.earliest_review)}</strong> to <strong>${esc(meta.date_range.latest_review)}</strong>). ` +
       `All ratings shown are the <strong>average of collected reviews</strong>, not the true rating of all customers — public reviews skew toward unusually positive or negative experiences, and review scrapers retrieve only a subset of total reviews shown on Google. ` +
       `Theme counts apply strictly to the <strong>${fmtInt(network.reviews_theme_tagged)}</strong> reviews containing text.`;
   }
@@ -373,9 +373,47 @@
   }
 
   function renderRankTables(data) {
-    const { meta, network, top20, bottom20 } = data;
+    const { meta, network, top20, bottom20, cafes } = data;
     document.getElementById('rank-rule-note').textContent =
       `Minimum ${meta.min_reviews_for_rank} collected reviews required to qualify (${fmtInt(network.qualified_for_rank_count)} of ${fmtInt(network.cafes_found)} cafes qualified).`;
+
+    // Build spotlight of cafes to inspect first (trending down + lowest 8 in Bottom 20, deduped)
+    const attentionMap = new Map();
+    for (const c of cafes.filter((x) => x.trending_down)) attentionMap.set(c.place_id, { ...c, flag: 'Trending down (90d)' });
+    for (const c of bottom20.slice(0, 8)) {
+      if (!attentionMap.has(c.place_id)) attentionMap.set(c.place_id, { ...c, flag: 'Lowest recent avg' });
+    }
+    const attentionList = Array.from(attentionMap.values()).sort((a, b) => a.avg_rating_collected - b.avg_rating_collected);
+
+    document.getElementById('attention-cafes-grid').innerHTML = attentionList
+      .map((c) => {
+        const complaints = (c.top_negative_themes || [])
+          .map((t) => `<span class="badge badge-bad">${esc(t.label)} (${t.count})</span>`)
+          .join(' ');
+        const quoteHtml = c.sample_negative_quote
+          ? `<div class="quote-item neg" style="margin-top:8px;">“${esc(c.sample_negative_quote.quote)}”<span class="quote-meta">${c.sample_negative_quote.stars}★${c.sample_negative_quote.date ? ` · ${esc(c.sample_negative_quote.date)}` : ''}</span></div>`
+          : '';
+        return `
+        <div class="attention-item">
+          <div class="attention-head">
+            <div>
+              <div class="cafe-name-cell">${c.maps_url ? `<a href="${esc(c.maps_url)}" target="_blank" rel="noopener noreferrer">${esc(c.name)}</a>` : esc(c.name)}</div>
+              <div class="cafe-sub-cell">${esc(c.city)} · Collected ${fmtInt(c.collected_reviews)} of ${fmtInt(c.google_review_count)} shown on Google</div>
+            </div>
+            <div class="attention-badges">
+              ${ratingBadge(c.avg_rating_collected)}
+              <span class="badge badge-bad">${fmtPct(c.pct_1_2_star)} 1–2★</span>
+              ${c.trending_down ? `<span class="badge badge-bad">90d: ${c.trend_delta.toFixed(2)}★</span>` : ''}
+            </div>
+          </div>
+          <div class="attention-complaints">
+            <span class="ac-label">Top complaints mentioned:</span>
+            ${complaints || '<span class="badge badge-muted">No recurring theme</span>'}
+          </div>
+          ${quoteHtml}
+        </div>`;
+      })
+      .join('');
 
     document.getElementById('top20-body').innerHTML = top20
       .map(
@@ -400,7 +438,7 @@
         <td class="num">${i + 1}</td>
         <td>
           <div class="cafe-name-cell">${esc(c.name)}</div>
-          <div class="cafe-sub-cell">${esc(c.city)}${c.top_negative_themes?.length ? ` · Top complaints: ${c.top_negative_themes.slice(0, 2).map((t) => esc(t.label)).join(', ')}` : ''}</div>
+          <div class="cafe-sub-cell">${esc(c.city)}${c.top_negative_themes?.length ? ` · Complaints: ${c.top_negative_themes.map((t) => `${esc(t.label)} (${t.count})`).join(', ')}` : ''}</div>
         </td>
         <td class="num">${ratingBadge(c.avg_rating_collected)}</td>
         <td class="num"><span class="badge badge-bad">${fmtPct(c.pct_1_2_star)}</span></td>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blue Tokai Coffee Roasters: Customer Experience Snapshot from Public Reviews</title>
+  <meta name="description" content="Independent customer experience snapshot of Blue Tokai Coffee Roasters cafes in India from public Google Maps reviews." />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <span class="kicker">Public Review Analysis · India</span>
+          <h1>Blue Tokai Coffee Roasters: Customer Experience Snapshot from Public Reviews</h1>
+          <p class="subtitle">
+            Data collected <strong id="header-run-date">Loading…</strong>
+            &nbsp;·&nbsp; HQ: Gurugram, India (per bluetokaicoffee.com)
+            &nbsp;·&nbsp; Independent analysis by <a href="https://lakshaypapneja.me" target="_blank" rel="noopener noreferrer">Lakshay Papneja, lakshaypapneja.me</a>
+          </p>
+        </div>
+      </div>
+      <div class="disclaimer-bar">
+        This independent analysis uses publicly visible Google Maps reviews only and is not affiliated with, sponsored by, or endorsed by Blue Tokai Coffee Roasters (Muhavra Enterprises Pvt. Ltd.).
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 2. KPI CARDS -->
+    <section class="section" aria-label="Network summary metrics">
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card"><div class="kpi-label">Cafes Covered</div><div class="kpi-value" id="kpi-cafes">—</div><div class="kpi-sub" id="kpi-cafes-sub"></div></div>
+        <div class="kpi-card"><div class="kpi-label">Reviews Collected</div><div class="kpi-value" id="kpi-reviews">—</div><div class="kpi-sub" id="kpi-reviews-sub"></div></div>
+        <div class="kpi-card"><div class="kpi-label">Avg Rating (Collected)</div><div class="kpi-value accent" id="kpi-avg">—</div><div class="kpi-sub" id="kpi-avg-sub"></div></div>
+        <div class="kpi-card"><div class="kpi-label">1–2 Star Share</div><div class="kpi-value bad" id="kpi-neg">—</div><div class="kpi-sub" id="kpi-neg-sub"></div></div>
+        <div class="kpi-card"><div class="kpi-label">Cafes Trending Down</div><div class="kpi-value" id="kpi-trend">—</div><div class="kpi-sub" id="kpi-trend-sub"></div></div>
+      </div>
+    </section>
+
+    <!-- 3. WHAT WE COLLECTED BOX (ABOVE THE FOLD) -->
+    <section class="section" aria-label="Data collection summary">
+      <div class="collected-box">
+        <h2>What we collected</h2>
+        <div class="collected-stats">
+          <div class="collected-stat">
+            <div class="cs-num" id="wc-cafes">—</div>
+            <div class="cs-label">Cafes found on Google Maps (India)</div>
+          </div>
+          <div class="collected-stat">
+            <div class="cs-num" id="wc-collected">—</div>
+            <div class="cs-label" id="wc-collected-label">Reviews collected</div>
+          </div>
+          <div class="collected-stat">
+            <div class="cs-num" id="wc-text">—</div>
+            <div class="cs-label" id="wc-text-label">Reviews with text (theme-tagged)</div>
+          </div>
+          <div class="collected-stat">
+            <div class="cs-num" id="wc-rating-only">—</div>
+            <div class="cs-label">Rating-only reviews (no text)</div>
+          </div>
+        </div>
+        <p class="collected-caveat" id="wc-caveat"></p>
+      </div>
+    </section>
+
+    <!-- 4. RATING DISTRIBUTION + MONTHLY TREND (+ CITY VIEW) -->
+    <section class="section" aria-label="Rating distribution and trends">
+      <div class="section-header">
+        <h2>Rating Distribution &amp; Monthly Trend</h2>
+        <p class="section-note" id="charts-date-range"></p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Rating distribution of collected reviews</h3>
+          <p class="card-sub">Share of 1 to 5 star ratings across all collected reviews.</p>
+          <div class="chart-wrap">
+            <canvas id="rating-dist-chart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Monthly average rating &amp; review volume</h3>
+          <p class="card-sub">Average of collected reviews (line) and monthly review volume (bars) over the last 24 months with data.</p>
+          <div class="chart-wrap">
+            <canvas id="monthly-trend-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 18px;">
+        <h3>City view</h3>
+        <p class="card-sub">Average rating of collected reviews, collected vs. Google-shown volume, and 1–2 star share by city.</p>
+        <div class="table-wrap">
+          <table id="city-table">
+            <thead>
+              <tr>
+                <th>City</th>
+                <th class="num">Cafes Covered</th>
+                <th class="num">Collected of Google Shown</th>
+                <th class="num">Avg Rating (Collected)</th>
+                <th class="num">% 1–2 Star</th>
+                <th class="num">Trending Down</th>
+              </tr>
+            </thead>
+            <tbody id="city-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MAP OF CAFES -->
+    <section class="section" aria-label="Cafe map">
+      <div class="section-header">
+        <h2>Cafe Map (Colored by Rating)</h2>
+        <p class="section-note">Click any marker to see collected vs. Google-shown reviews, average rating, and 90-day trend.</p>
+      </div>
+      <div class="card">
+        <div id="cafe-map"></div>
+        <div class="map-legend">
+          <span class="legend-item"><span class="dot" style="background:#15803d;"></span> 4.5★ and above</span>
+          <span class="legend-item"><span class="dot" style="background:#2563eb;"></span> 4.0–4.49★</span>
+          <span class="legend-item"><span class="dot" style="background:#d97706;"></span> 3.5–3.99★</span>
+          <span class="legend-item"><span class="dot" style="background:#b91c1c;"></span> Below 3.5★</span>
+          <span class="legend-item"><span class="dot" style="background:#9ca3af;"></span> No collected reviews</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEARCHABLE, SORTABLE TABLE OF ALL CAFES -->
+    <section class="section" aria-label="All cafes directory">
+      <div class="section-header">
+        <h2>All Cafes</h2>
+        <p class="section-note">Search, filter, and click column headers to sort. 90-day trend requires ≥10 reviews in each 90-day window.</p>
+      </div>
+      <div class="card">
+        <div class="controls-row">
+          <input type="search" id="cafe-search" class="control-input" placeholder="Search cafe name or address…" aria-label="Search cafes" />
+          <select id="filter-city" class="control-select" aria-label="Filter by city">
+            <option value="">All cities</option>
+          </select>
+          <select id="filter-rating" class="control-select" aria-label="Filter by rating">
+            <option value="">All ratings (collected)</option>
+            <option value="4.5+">4.5★ and above</option>
+            <option value="4.0-4.49">4.0–4.49★</option>
+            <option value="3.5-3.99">3.5–3.99★</option>
+            <option value="<3.5">Below 3.5★</option>
+            <option value="none">No collected reviews</option>
+          </select>
+          <select id="filter-trend" class="control-select" aria-label="Filter by 90-day trend">
+            <option value="">All 90-day trends</option>
+            <option value="down">Trending down (≤ −0.2★)</option>
+            <option value="eligible">Has enough data</option>
+            <option value="insufficient">Not enough data</option>
+          </select>
+          <span class="control-count" id="table-count"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="sortable" data-sort="name">Cafe</th>
+                <th class="sortable" data-sort="city">City</th>
+                <th class="sortable num" data-sort="collected_reviews">Collected of Google Shown</th>
+                <th class="sortable num" data-sort="avg_rating_collected">Avg (Collected)</th>
+                <th class="sortable num" data-sort="google_rating">Google Rating</th>
+                <th class="sortable num" data-sort="pct_1_2_star">% 1–2 Star</th>
+                <th class="sortable num" data-sort="trend_delta">90-Day Change</th>
+              </tr>
+            </thead>
+            <tbody id="cafes-table-body"></tbody>
+          </table>
+        </div>
+        <div class="pagination-row">
+          <span id="pagination-info"></span>
+          <div>
+            <button type="button" class="btn" id="prev-page">Previous</button>
+            <button type="button" class="btn" id="next-page">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TOP 20 / BOTTOM 20 -->
+    <section class="section" aria-label="Top 20 and Bottom 20 cafes">
+      <div class="section-header">
+        <h2>Top 20 &amp; Bottom 20 Cafes</h2>
+        <p class="section-note" id="rank-rule-note"></p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Top 20 cafes (by average of collected reviews)</h3>
+          <p class="card-sub">Highest average collected ratings among cafes meeting the minimum sample size.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Cafe</th>
+                  <th class="num">Avg (Coll.)</th>
+                  <th class="num">Google</th>
+                  <th class="num">Collected / Shown</th>
+                </tr>
+              </thead>
+              <tbody id="top20-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Bottom 20 cafes (by average of collected reviews)</h3>
+          <p class="card-sub">Lowest average collected ratings among cafes meeting the minimum sample size.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Cafe</th>
+                  <th class="num">Avg (Coll.)</th>
+                  <th class="num">% 1–2★</th>
+                  <th class="num">Collected / Shown</th>
+                </tr>
+              </thead>
+              <tbody id="bottom20-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. COMPLAINT AND PRAISE THEMES: NETWORK VS BOTTOM 20 -->
+    <section class="section" aria-label="Review themes">
+      <div class="section-header">
+        <h2>Complaint &amp; Praise Themes: Network vs. Bottom 20 Cafes</h2>
+        <p class="section-note" id="themes-subtitle"></p>
+      </div>
+      <div class="card">
+        <h3>Negative mention rate: Network vs. Bottom 20 cafes</h3>
+        <p class="card-sub">Share of tagged text reviews mentioning each theme negatively (% of text reviews in Network vs. % of text reviews in Bottom 20 cafes).</p>
+        <div class="chart-wrap" style="height: 360px;">
+          <canvas id="themes-compare-chart"></canvas>
+        </div>
+        <div class="theme-grid" id="theme-cards"></div>
+      </div>
+    </section>
+
+    <!-- 9. PRACTICAL OBSERVATIONS FOR FOUNDERS -->
+    <section class="section" aria-label="Observations for founders">
+      <div class="section-header">
+        <h2>Practical Observations for Founders</h2>
+        <p class="section-note">Grounded strictly in the collected public reviews; phrased as patterns to inspect, not verdicts.</p>
+      </div>
+      <div class="obs-list" id="observations-list"></div>
+    </section>
+  </main>
+
+  <!-- 10. METHOD AND LIMITS FOOTER -->
+  <footer class="method-footer">
+    <div class="container">
+      <h2>Method &amp; Limits</h2>
+      <div class="method-grid" id="method-grid"></div>
+      <div class="footer-bottom">
+        <span>Independent analysis by <a href="https://lakshaypapneja.me" target="_blank" rel="noopener noreferrer">Lakshay Papneja (lakshaypapneja.me)</a></span>
+        <span>Not affiliated with or endorsed by Blue Tokai Coffee Roasters. Public data only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

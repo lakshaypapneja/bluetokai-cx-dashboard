@@ -1,0 +1,944 @@
+[
+  {
+    "sample_no": 1,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sUGMwaEVOMGM1WkU5Q2VrY3RkWFZsY1ZCbk1rRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Best",
+    "assigned_tags": [],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 2,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOUVlYUTNjbTlQU0V0SWExbHFka3BZYldoc2NrRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Best",
+    "assigned_tags": [],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 3,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OU05IWlRNazR6UWpScVRXRmFaRGM1ZDJjeldIYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Great coffee, quiet spot in the airport, super friendly and helpful service by Jyoti:)",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "noise",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 4,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25JemFWOUVjV1kyYlhSSmJIRnpUVVkwY0ROTFltYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "One of the best cafe to have a coffee and all kinds of food. Staff is very friendly and very cooperative. One of the nicest cafe where you can sit and forget everything for a while. Be it solo, family, couple the cafe is welcoming for everyone. The moment you enter the cafe has that \"happy\" and \"peace\" kind of vibe. All their coffess and cakes and croissants are must try.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 5,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4d2NIUk9SRkpmZFVGU05sSnBjbFF4Vlc1UVpuYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Sonali was excellent in her service. I liked the latte and the coffee, very welcoming vibe.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 6,
+    "review_id": "places/ChIJHwAiOOy9yzsR_ehYf6e-7-g/reviews/Ci9DQUlRQUNvZENodHljRjlvT2psRVprTnlNbUpGUkUxM2NtcGtVVE5RZG1Gb1QyYxAB",
+    "stars": 1,
+    "language": "en",
+    "text": "I am a big patron of Blue Tokai in Bangalore and was so happy to see the outlet when I landed at Hyderabad airport but that happiness was short lived. I ordered my usual Vietnamese iced coffee and the only way I can describe the coffee was \"liquid puke\" - had to throw the whole coffee away. Blue Tokai you need to better manage quality while expanding your business. Very disappointed.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "negative"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 7,
+    "review_id": "places/ChIJCWjQX7YjDTkR5yWsSwcxgfU/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pWZmFreFRTVEpuV1dveFdXSnRhVVZNVUhGQlNtYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Had a really nice experience at Blue Tokai Origins, Gurgaon. The coffee was great, the food was yum, the ambience was calm and inviting, and what really stood out was the staff, they were genuinely warm, friendly, and attentive without being overbearing. It’s the kind of place where you can sit back, enjoy your coffee, and have a good time. Definitely a lovely spot to visit :)",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "noise",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 8,
+    "review_id": "places/ChIJs6tyk7kfDTkRrtTcw5SCzCs/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xWS1oyWkhTRmgwUjJkR09FOXdhMEkwTFRkRlNrRRAB",
+    "stars": 1,
+    "language": "en",
+    "text": "Horrible food after eating mushroom cream croissant my head started spinning. I was unable to stand , focus. MAKE good food and then send it to blue tokai. Don't send stale food. Ms pooja at blue tokai vasant kunj has been very courteous, kind welcoming. She was the one who had asked why am 8 not having the croissant. The food is not upto the mark. Priyanka charla. After eating my head started spinning. Not able to focus. What is going on What kind of food are you serving. Check the quality control of your food. HORRIBLE FOOD. It was only bun. No filling at all . What have you charged 256 rs for. When you are charging that kind of money. The fillings should be worth it. Your food is overpriced and is not worth it.",
+    "assigned_tags": [
+      {
+        "theme": "taste/freshness",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "food",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "pricing/value",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "billing/payment",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "wifi/work-friendliness",
+        "sentiment": "negative"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 9,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwNk5YTmFRbkZyUmtOTlNERlNkbDlrT0UxdU5uYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Good food and good service. Ayush welcoming nature is good",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 10,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WUWVtZzBja0UxUm14NWJHSmxZMDFCZUdNMVJtYxAB",
+    "stars": 3,
+    "language": "en",
+    "text": "Place is beautiful service was also nice mr.Vishal served very pretty coffee art 👌😄",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "neutral"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 11,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214dVRrUjNhMkpFWnpoeE0yaEJjMDVqY1hjMmRWRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Must Try Macha",
+    "assigned_tags": [],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 12,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OWWJGVk1XbnBCUkdab1ZVaHJTV1JQTVU5RVdtYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Lovely ambience and food.",
+    "assigned_tags": [
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 13,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRFozZFliRXhFY2tOTGNsVlFaMFp6VmpVNFJHYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Good food",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 14,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xZMWFIWm1aWHAzUldaa1VEVmxaVzEwTTFWVFYzYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "The best coffee stop in town",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 15,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKcU9YWlpWV3RYTkdrM1JVUXRWVEEyWVVSc1gyYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Best service, excellent stafff",
+    "assigned_tags": [
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 16,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GZlRVRjBTMGt6YTB4TU56bHVNMVpYTFZKMlJrRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Best food and service",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 17,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sSVZ6UlRaMVJJYTFKVlowMUpkbGhVWW1wTGRXYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Very good food and ambience. Must try hot chocolate and hazelnut croissant",
+    "assigned_tags": [
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 18,
+    "review_id": "places/ChIJvbYSagAdDTkRUL-F-ll9Ryw/reviews/Ci9DQUlRQUNvZENodHljRjlvT25kSVpXRldlVk5IY1VJMmNqbE9VbkpWYURSYVlWRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Food was very delicious and the iced Latte was just amazing 🤩 and the ambience was quite which we liked a lot , the people working there are very kind i don't remember there names but the one named gaurav was very nice in his work he helped us with our order very nicely, the service was too good 😊",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "wifi/work-friendliness",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 19,
+    "review_id": "places/ChIJETS_C0PvDzkRCOEwyFIlzVM/reviews/Ci9DQUlRQUNvZENodHljRjlvT205TVZFVk9kRTUxWVhaWGQyaG9ZVmx6UVZSelkyYxAB",
+    "stars": 4,
+    "language": "en",
+    "text": "Good coffee as always at any blue tokai location. This location was jam packed with people when I visited. Regardless of the crowd, the service was quick. I stopped there only for a coffee.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "packaging/online order",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "parking/location",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 20,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GS1NXdDBOSEZvZGtod1FYbHRXRVJyTVdsWlUzYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Thanks Gagan, nice coffee and good experience",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 21,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCWGVEWnBXR294TFRRelpFNUxWV3h2Y2s4MGJFRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "I had a coffee at Kothrud blue tokai it was amazing experience and pratham and siddhant was best at suggesting me coffee and to friendly 😉",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 22,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGUmMyNXdVWHBqY2t4TFRuWk5TbHBsV0ZKTlpXYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "I guess the name is Vietnam cold coffee 😜 may b am little wrong... but that's amazing! Visited Blue टोकियो twice in a week just to have that coffee",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 23,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psWWMxOUNkVTVaYWtoSVFrcFViRlIzZUc5WWVVRRAB",
+    "stars": 5,
+    "language": "fil",
+    "text": "Sangita and Ayon were very good people.",
+    "assigned_tags": [],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 24,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25odFgyNTBNMUZOWjNWR1NVRTRXR3R3YWtoRmJtYxAB",
+    "stars": 1,
+    "language": "en",
+    "text": "Very disappointing cappuccino. It was extremely watery, had an unpleasant coffee bean taste as if poor-quality or stale beans had been used, and the cup wasn't even filled properly. There was very little coffee, no rich espresso flavour, and none of the creamy texture you'd expect from a cappuccino. Definitely not worth the price.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "pricing/value",
+        "sentiment": "negative"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 25,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1TldFSktjMk54YjJwMldEVTJRVVZRZVMxb2RIYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Outstanding customer experience and one of the best coffee I had. Great ambience",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 26,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSVUxSTNNVGxQUVV4aVNUSk9Vak5EYVhKSFpXYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Good food with good staff",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 27,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SRFEwdDRObXhaVkZOSE9YaHlWVkJtYlU1aldXYxAB",
+    "stars": 1,
+    "language": "en",
+    "text": "We bought a cappuccino and mocha on delivery. The coffee was made extra strong with no standard taste. Highly disappointed and no value for money at all.",
+    "assigned_tags": [
+      {
+        "theme": "packaging/online order",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "coffee quality",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "negative"
+      },
+      {
+        "theme": "pricing/value",
+        "sentiment": "negative"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xRd04zcExPV05wVVU5U2RTMUlPVUZUWnpORmIyYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Always severs the best coffee n pancakes.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sWGJsUmlRbWM1VVZnd1duVXpTVjlDVkZBMVdFRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "They serve of the best cappuccino",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sd1JFUkhiMjh6ZG5BemVGUmZRVVZVUTJSQlluYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Really good coffee cozy vibes & pure comfort ☕🎀",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 31,
+    "review_id": "places/ChIJd_uQUDbJ5zsRSI8H7wbTPuM/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tWbU5tWXlObTlLYmpnNU5XOVNMWHBIT0U5UGNFRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Excellent service from Pratham and Vishal! They were both very helpful, friendly, and professional. I received exactly what I asked for, and everything went smoothly. Really happy with the experience. Highly recommended!",
+    "assigned_tags": [
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNd1pYUm9ZVlprYWpjeVIyVXhUSGxNTW10c2NsRRAB",
+    "stars": 5,
+    "language": "hi",
+    "text": "The coffee was good, and the taste was quite good. The flavor was fresh and smooth. Overall, I liked the coffee.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 33,
+    "review_id": "places/ChIJc0xvDgDB5zsRNNJ3LNoGb9U/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xWQk4yYzJUMXBYYjNsbWRHOTZNbkl5VDNGbVNrRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "☕ **A Great Place to Sit and Unwind, with Good Coffee but Some Room for Improvement in Food!** I recently visited **Blue Tokai at Aurum Square** and had a fairly pleasant experience overall. What I liked the most about this outlet was the **seating and overall café atmosphere**. It’s a nice place to sit comfortably, have a cup of coffee, catch up with friends, have a casual meeting, or simply spend some relaxed time by yourself. The ambience has that familiar Blue Tokai feel—simple, modern, and comfortable without being overly flashy. One of the biggest positives for me was the **seating space**. It felt like a place where you could actually sit for some time rather than just quickly grab your coffee and leave. The setup makes it suitable for both casual conversations and spending some quiet time. If you’re looking for a café at Aurum Square where you can sit comfortably and enjoy your coffee at your own pace, this outlet is definitely worth considering. Coming to the **coffee**, I really liked it. The coffee was nicely prepared and had the quality and flavour I generally expect from Blue Tokai. It was enjoyable and probably the highlight of my visit. For someone who primarily visits cafés for coffee, this outlet does deliver on that front. The coffee was good enough to make me want to come back and try some of their other options on a future visit. For food, I decided to try the **Smoky Chicken Roll**. The roll itself sounded quite tempting, and I was looking forward to trying it. Unfortunately, this was where my experience was a little disappointing. The biggest issue was that the **roll was served cold and wasn’t warmed up**. A chicken roll is something I personally prefer to have warm, especially when it is meant to be a freshly served café snack. The temperature made quite a difference to the overall experience. Even if the ingredients and flavours are decent, having a roll served cold can take away from the enjoyment. I feel that simply warming it properly before serving would have made the dish much better. It would have been more appetising and would have complemented the smoky flavours of the chicken much better. That said, I wouldn’t consider the food experience enough to write off the outlet completely. The coffee was good, the seating was comfortable, and the ambience was pleasant. It could have simply been an issue with how my particular order was served that day. Hopefully, this is something the staff can pay a little more attention to, especially with items like wraps and rolls that are generally expected to be served warm. Overall, I would say **Blue Tokai Aurum Square is a nice café for coffee and spending some relaxed time**. The seating is one of its strongest points, and the coffee was definitely enjoyable. My only major disappointment was the Smoky Chicken Roll being served cold instead of warm. I would definitely be open to visiting again, particularly for the coffee and ambience, but on my next visit I would expect the food to be served at the right temperature. ⭐ **Overall Rating: 4/5** ☕ **Coffee:** 4.5/5 🍗 **Smoky Chicken Roll:** 3/5 🪑 **Seating:** 4.5/5 ✨ **Ambience:** 4/5 👍 **Overall Experience:** 4/5 **Verdict:** A comfortable spot at Aurum Square for good coffee and relaxed seating. The food could use a little more attention, particularly when it comes to serving temperature.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "noise",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "pricing/value",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "packaging/online order",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "wifi/work-friendliness",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMlVqaHFWbkpSU21SaGIyRlZibFp1VW5WelMxRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Nice coffee",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 35,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CWVNXeHlWa3MwWjJKSGVHcHdVWHBrU1d0MkxXYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Awesome energy, drinks, ambience. We made our insta reel too hahaha with friends who never make one.<br>Kuch tou baat hai unkind coffee mein.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 36,
+    "review_id": "places/ChIJkY_qdxg9DTkRglRPOhafhpU/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xSck5YZ3lOMlUyVFhCaFR6WkJUVGx6UVVGdGVFRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Very nice all product and atmosphere. Really like it.and staff is very polite and excellent service please visit felex plaza cafe",
+    "assigned_tags": [
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 37,
+    "review_id": "places/ChIJJ43yU4S7wjsR-VnQTmfHEww/reviews/Ci9DQUlRQUNvZENodHljRjlvT2t0RGRXWmpRamR3VFZoclIydzRibGhFVm5reFVtYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "We tried their smoked chicken ham and cheese crossaint and it was 10/10. Go with Spanish latte if you want mild flavor of coffee and the chocolate hazelnut crossaint was amazing too.",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 38,
+    "review_id": "places/ChIJZz-6IlUXrjsRi1si_Ivx9zk/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tkcE1YSjBNVmhzZG5GdVh6WkdMV1V6TWxnMFgyYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "☕✨ Had one of the best coffee experiences at Blue Tokai Coffee Roasters today and honestly every single thing felt perfect! From the moment the coffee arrived, the aroma itself was enough to make the entire mood better 🤎 The latte art was absolutely beautiful 😍 and the coffee tasted super rich, smooth, fresh, and perfectly balanced — not too bitter, not too sweet, just pure premium café vibes ☕🔥 The americano was strong, bold, and refreshing, exactly how a real coffee lover would want it. You can genuinely taste the quality of the beans in every sip 👌✨ The grilled sandwich was another highlight 🥪🔥 Crispy on the outside, cheesy and flavorful inside, perfectly toasted with those café-style grill marks that made it look as good as it tasted 😋 And the chips on the side added that perfect crunchy touch 🍟✨ Everything was served fresh and hot, and the presentation was simple yet aesthetic 💙 The blue cups and plates gave such a calm and cozy vibe that the whole experience felt premium and relaxing 🌟 The ambiance was peaceful, clean, and perfect for chilling, working, or spending quality time with friends ❤️📖💻 The staff were polite, the service was quick, and the overall atmosphere had that warm café energy that makes you want to stay longer and order another cup ☕✨ Definitely one of the best places for coffee lovers in Bangalore! If you enjoy good coffee, cozy vibes, aesthetic presentation, and delicious café food, this place is absolutely worth visiting 💯🔥 Highly recommended for coffee dates, work sessions, or just treating yourself to a peaceful evening 🤍☕",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 39,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tRMmRWOVBhRVJaTW10cVoxOUNYM3BtYTNSaWVtYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Good service specially thanks Sajid I'm very happy 😊",
+    "assigned_tags": [
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 40,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKWVJHRXpiSEZRVVhrNFNqVmlSSGM1YWxwbmJIYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Thank you blue tokai, we spent a good time with family and Suman sengupta serve us nicely thanks suman",
+    "assigned_tags": [],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 41,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xdk1qWlZlak5vZWtSMWNETlllSGxCTmpkSlNsRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Very tasty food and true Indian coffee, highly recommend! Nice experience and staff",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25rME4yMXBXbVYzZERkNWIwWjJaWHBOZDI5RFVXYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Thank you for your wonderful service and a great pour over, Gurprasad.",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 43,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KRVdrMTViVWRNUlVSblQwRmFlVkJIV1VKaFMwRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Best coffee and food joint available",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 44,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTlZqVjBRVkJVYW1KNWVqQldOVmxpTm5SMFMyYxAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Outstanding food and beverage",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 45,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5cFUxaEVaMk5EWDNOblVraExjWEl3ZVRkQ09GRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Coffee lovers must visit place, Nice ambience..cooperative staff..highly recommended",
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 46,
+    "review_id": "places/ChIJFduOVkARrjsR1Rnq5RZUX7o/reviews/Ci9DQUlRQUNvZENodHljRjlvT21abVNXUllNMkV6Y21KRlEzcHhTSGw1VkdkM1JGRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Really nice location, away from the usual Bangalore crowd and rush. A quiet, peaceful spot that’s perfect if you want to sit and get some work done. As always, the beverages were great, and the food was equally good with nice quality. Definitely a place I’d visit again.",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "noise",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "wifi/work-friendliness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "parking/location",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 47,
+    "review_id": "places/ChIJCWjQX7YjDTkR5yWsSwcxgfU/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tGaVNFVkNORE15UlU1QldYSlFORk5OZVdwVk5sRRAB",
+    "stars": 4,
+    "language": "en",
+    "text": "Had a wonderful experience at Blue Tokai, Ireo Sector 58 Gurgaon. The café has a very relaxing ambience with comfortable seating and a great coffeehouse vibe. We especially loved the pasta — it was fresh, creamy, and full of flavour. The quality of food and service was impressive, and the staff was courteous and attentive. A perfect place for coffee meetings, casual hangouts, or simply spending some peaceful time. Would definitely visit again!",
+    "assigned_tags": [
+      {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "taste/freshness",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 48,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5MVRHZHhka2d3U1RaWVREVmtkemhIWXpNeU9GRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Good service",
+    "assigned_tags": [],
+    "tag_method": "keyword"
+  },
+  {
+    "sample_no": 49,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psb1dHSkRjWEkxUm1sNWRqaFhNbVZ0ZHpjd1NGRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Food and service was great",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
+  },
+  {
+    "sample_no": 50,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2swNVF6VjROV1pOWWpGblpEWm9VbWwzTmpSRVZrRRAB",
+    "stars": 5,
+    "language": "en",
+    "text": "Very good food and service<br>Family restaurant",
+    "assigned_tags": [
+      {
+        "theme": "food",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "keyword"
+  }
+]

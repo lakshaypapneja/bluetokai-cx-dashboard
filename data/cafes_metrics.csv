@@ -1,0 +1,246 @@
+place_id,name,city,state,lat,lng,google_rating,google_review_count,collected_reviews,text_reviews,avg_rating_collected,pct_1_2_star,recent_90d_count,recent_90d_avg,prev_90d_count,prev_90d_avg,trend_delta,trending_down
+ChIJq6pLrmvJ5zsR9C5yYxXM-Sc,Blue Tokai Coffee Roasters | Bandra,Mumbai,Maharashtra,19.0603995,72.8243282,4.4,1484,40,17,4.63,2.5,24,4.79,11,4.36,0.43,false
+ChIJmwUFKqHvDzkR42KC6-642Dc,Blue Tokai Coffee Roasters | Mohali,Mohali,Punjab,30.680730399999995,76.7234306,4.7,1449,100,77,4.75,5,100,4.75,0,,,false
+ChIJSSy6ACK35zsRiUPtR6RnPXA,Blue Tokai Coffee Roasters | Versova,Mumbai,Maharashtra,19.1328358,72.8123492,4.3,1407,26,11,4.35,7.7,22,4.32,4,4.5,,false
+ChIJW7mwzRLiDDkRZPouj0tNbHE,Blue Tokai Coffee Roasters | Hauz Khas,Delhi,Delhi,28.553048399999998,77.20782369999999,4.3,1385,100,47,4.41,8,23,4.35,23,4.52,-0.17,false
+ChIJa0iR-SkdDTkRaNgadwUjAdE,Blue Tokai Coffee Roasters | Vasant Kunj,Delhi,Delhi,28.5380692,77.1428758,4.4,1334,26,9,4.42,7.7,26,4.42,0,,,false
+ChIJlWMXff0VrjsRjBmmWgHsTMA,Blue Tokai Coffee Roasters | HSR Layout,Bengaluru,Karnataka,12.912798700000002,77.64481119999999,4.3,1195,80,71,4.8,2.5,80,4.8,0,,,false
+ChIJo0UqiJPtDzkR7kbF2R6Txns,Blue Tokai Coffee Roasters | Chandigarh 35C,Chandigarh,Chandigarh,30.722671199999994,76.7621566,4.8,1180,100,77,4.9,1,100,4.9,0,,,false
+ChIJQ1jYMS8ZDTkRKv-ymsy5Wrw,Blue Tokai Coffee Roasters | Sikanderpur,Gurugram,Haryana,28.480470099999998,77.0925178,4.4,1164,80,57,4.84,1.3,26,4.96,27,4.93,0.04,false
+ChIJSSJ-9qntDzkRpEIM2WprTow,Blue Tokai Coffee Roasters | Chandigarh Sector 8,Chandigarh,Chandigarh,30.7400736,76.7925724,4.7,1158,26,18,4.85,3.8,26,4.85,0,,,false
+ChIJHW0IKcPlDDkRvMkRVc0fqzI,Blue Tokai Coffee Roasters | Noida,Noida,Uttar Pradesh,28.590508999999997,77.3190785,4.4,1154,26,12,4.96,0,26,4.96,0,,,false
+ChIJD10c3tm35zsRNjm-2Wh314k,Blue Tokai Coffee Roasters | Oshiwara,Mumbai,Maharashtra,19.1516834,72.8303061,4.2,1149,26,10,4.27,7.7,19,4.32,7,4.14,,false
+ChIJG7f2CaIDDTkRL7zKdwHroCk,"Blue Tokai Coffee Roasters | Connaught Place, N Block",Delhi,Delhi,28.6310385,77.2219735,4.2,1129,26,12,4.31,7.7,26,4.31,0,,,false
+ChIJI-8xL29xAjoR-NcNzjsfOrw,Blue Tokai Coffee Roasters | Southern Avenue,Kolkata,West Bengal,22.516863100000002,88.360141,4.4,1074,20,11,3.9,25,20,3.9,0,,,false
+ChIJs4wBFwN3AjoR6hIpihpY0rE,Blue Tokai Coffee Roasters | Park Street,Kolkata,West Bengal,22.5548009,88.3505576,4.4,1062,26,12,4.5,7.7,26,4.5,0,,,false
+ChIJGXV0jQDjDDkRq_y02mpUpCQ,Blue Tokai Coffee Roasters | Deer Park,Delhi,Delhi,28.559611699999998,77.1969458,4.4,992,26,14,4.38,11.5,23,4.35,3,4.67,,false
+ChIJd7g4pRd1AjoR03qhh2meYyo,"Blue Tokai Coffee Roasters | Sector 5, Salt Lake",Kolkata,West Bengal,22.576318399999998,88.4420919,4.5,990,26,22,4.73,3.8,26,4.73,0,,,false
+ChIJ_68zJivBwjsRmUtUdpff2_M,Blue Tokai Coffee Roasters | Koregaon Park,Pune,Maharashtra,18.538899999999998,73.8968117,4.4,967,25,12,4.68,0,25,4.68,0,,,false
+ChIJHXU9n7sdDTkRtITuIDLGj1Y,Blue Tokai Coffee Roasters | Vasant Vihar,Delhi,Delhi,28.557371399999997,77.1643973,4.4,951,26,18,4.69,7.7,26,4.69,0,,,false
+ChIJhRLztAbBwjsRM_KXnzpV1YE,Blue Tokai Coffee Roasters | Ghole Road,Pune,Maharashtra,18.5241765,73.84378559999999,4.3,919,5,5,4.2,0,2,3.5,3,4.67,,false
+ChIJETS_C0PvDzkRCOEwyFIlzVM,Blue Tokai Coffee Roasters Origins | HLP Gallerria Mohali,Mohali,Punjab,30.698750999999998,76.72619499999999,4.8,874,5,5,4.6,0,4,4.5,1,5,,false
+ChIJ-So9AgCTDzkRn1v-hfQ0M30,Blue Tokai Coffee Roasters | Panchkula,Panchkula,Haryana,30.684793199999998,76.8470734,4.9,865,5,5,4.4,0,2,5,2,4,,false
+ChIJI07gg0IVrjsRbzuWqyD8tjE,Blue Tokai Coffee Roasters | Jayanagar,Bengaluru,Karnataka,12.922656499999999,77.5846667,4.5,851,5,5,5,0,4,5,1,5,,false
+ChIJj__WsgB1AjoRlRj7BsOK_P4,"Blue Tokai Coffee Roasters | Sector 3, Salt Lake City",Kolkata,West Bengal,22.5734887,88.409022,4.6,798,5,5,5,0,4,5,1,5,,false
+ChIJ75ndzEHjDDkR44wvQSmA5ms,Blue Tokai Coffee Roasters | Khan Market,Delhi,Delhi,28.599658899999998,77.226288,4.3,787,5,5,3.8,20,3,3.33,0,,,false
+ChIJZS9tf94YDTkR9vm6gSjCY9c,Blue Tokai Coffee Roasters | Galleria Market,Gurugram,Haryana,28.4673879,77.0821819,4.4,785,5,5,4.6,0,0,,1,5,,false
+ChIJDeumXh91AjoR1l0R1Gx8qtg,Blue Tokai Coffee Roasters | Bidhannagar,Kolkata,West Bengal,22.5949904,88.419247,4.5,781,100,73,4.82,3,100,4.82,0,,,false
+ChIJ8WxVQFx3AjoRD6QOjYcg0yE,Blue Tokai Coffee Roasters | Ballygunge,Kolkata,West Bengal,22.5271042,88.35359989999999,4.6,737,100,67,4.79,1,100,4.79,0,,,false
+ChIJjYwzWQApCTkRQU2Ajo2Yc6g,Blue Tokai Coffee Roasters | Rajendra Nagar,Dehradun,Uttarakhand,30.337931599999994,78.0215594,4.7,717,100,80,4.84,3,100,4.84,0,,,false
+ChIJy5np9TIVrjsRfLd79GM13jo,Blue Tokai Coffee Roasters | JP Nagar,Bengaluru,Karnataka,12.906858699999999,77.5993486,4.4,706,100,52,4.73,4,89,4.81,11,4.09,0.72,false
+ChIJv2zaEDLrDzkRp8GNhsgW5zg,Blue Tokai Coffee Roasters | Sector 82 Mohali,Mohali,Punjab,30.6603872,76.735339,4.9,705,100,51,4.96,1,100,4.96,0,,,false
+ChIJmfECtIPjDDkRaLeuhC2Or-E,Blue Tokai Coffee Roasters | GK 1,Delhi,Delhi,28.548350700000004,77.2417064,4.5,702,100,23,4.83,3,100,4.83,0,,,false
+ChIJeZEBj3VxAjoRXWyJ76WcVOU,Blue Tokai Coffee Roasters | New Alipore,Kolkata,West Bengal,22.5123233,88.3238903,4.5,682,100,71,4.75,5,100,4.75,0,,,false
+ChIJR1JVJMzH5zsRzHGqdWNgXoM,Blue Tokai Coffee Roasters | Powai,Mumbai,Maharashtra,19.1171954,72.9096874,4.2,659,100,72,4.7,5,58,4.76,42,4.62,0.14,false
+ChIJAaohXADrDzkRKQ25c8s58ig,Blue Tokai Coffee Roasters | Zirakpur,Zirakpur,Punjab,30.638345599999997,76.82472659999999,4.9,638,100,88,4.88,2,100,4.88,0,,,false
+ChIJlQgeUFtxAjoRbdufImbSDno,Blue Tokai Coffee Roasters | Lake Market,Kolkata,West Bengal,22.5147843,88.34774449999999,4.6,612,40,20,4.75,0,40,4.75,0,,,false
+ChIJJfpFTBbJ5zsRo0Foj83ISn8,"Blue Tokai Coffee Roasters | Khar, 14th Road",Mumbai,Maharashtra,19.066547999999997,72.8328404,4.4,608,20,12,4.65,5,20,4.65,0,,,false
+ChIJwS_U9DF3AjoRSc3__YBVBdU,Blue Tokai Coffee Roasters | Ritchie Road,Kolkata,West Bengal,22.5265455,88.35549019999999,4.7,600,100,71,4.87,1,82,4.85,18,4.94,-0.09,false
+ChIJg0tNbRKBGjkRYAKONNHMES8,Blue Tokai Coffee Roasters | Paragon Waterfront,Ludhiana,Punjab,30.902638899999996,75.78002780000001,4.8,588,5,5,4,20,0,,3,4.67,,false
+ChIJ6z7R-0iBGjkR7432ZeqzITI,Blue Tokai Coffee Roasters | Downtown Market,Ludhiana,Punjab,30.885972000000002,75.80375099999999,4.8,582,5,5,3.8,20,5,3.8,0,,,false
+ChIJD4vG_xnXCDkR8hHigzLfgk8,"Blue Tokai Coffee Roasters | Rajpur Road, Dehradun",Dehradun,Uttarakhand,30.381916999999998,78.088528,4.7,580,100,32,4.75,5,100,4.75,0,,,false
+ChIJlQuB5DjD5zsRFk4bLXC4mzY,Blue Tokai Coffee Roasters | Belapur,Navi Mumbai,Maharashtra,19.006535,73.032786,4.3,579,80,34,4.49,6.3,41,4.54,39,4.44,0.1,false
+ChIJTaiLvL7rDzkRrTrNsZGTiIw,Blue Tokai Coffee Roasters | HLP Zirakpur,Zirakpur,Punjab,30.633083,76.80044400000001,4.9,567,5,5,4.2,20,4,4,1,5,,false
+ChIJVXmScVTJ5zsRuoZHel6pVvc,Blue Tokai Coffee Roasters | Andheri East,Mumbai,Maharashtra,19.1103924,72.8741873,4.4,565,5,5,5,0,3,5,2,5,,false
+ChIJD6u4CuEPrjsRmKxsojVOot8,Blue Tokai Coffee Roasters | Sumadhura Capitol,Bengaluru,Karnataka,12.9852227,77.74921839999999,4.6,563,60,32,4.97,0,60,4.97,0,,,false
+ChIJfWmi5bNxAjoRumYTjl209-k,Blue Tokai Coffee Roasters | Jodhpur Park,Kolkata,West Bengal,22.508369800000004,88.3650265,4.7,557,5,5,4.8,0,1,5,4,4.75,,false
+ChIJffs8bmgdDTkRITlcPSi10jA,"Blue Tokai Coffee Roasters | Terminal 1, IGI Airport",Delhi,Delhi,28.5653859,77.12128469999999,4.5,539,5,5,4.6,0,3,4.67,2,4.5,,false
+ChIJV2LNKai75zsRBG2m0SnHxCY,Blue Tokai Coffee Roasters | Hiranandani Estate,Thane,Maharashtra,19.2611018,72.9851178,4.3,537,5,5,3.6,20,2,4.5,1,1,,false
+ChIJvZQLMwC5wjsR5waJC8-eFyU,Blue Tokai Coffee Roasters | Baner,Pune,Maharashtra,18.5684015,73.76754249999999,4.6,535,5,5,5,0,5,5,0,,,false
+ChIJ6ZadRCsXrjsROoq4qkDigYI,Blue Tokai Coffee Roasters | Kalyannagar,Bengaluru,Karnataka,13.0247437,77.63991659999999,4.3,535,5,5,3.6,20,3,3.33,2,4,,false
+ChIJAfBZ5r7JDzkRPHgM2jZG_Xo,"Blue Tokai Coffee Roasters | Jaggi City Center, Ambala",Ambala,Haryana,30.3680512,76.7998126,4.9,497,5,5,5,0,5,5,0,,,false
+ChIJ5wGbOs_hDDkR3YNcDcjgQLQ,Blue Tokai Coffee Roasters | Saket,Delhi,Delhi,28.5273863,77.21663939999999,4.4,477,5,5,4.6,0,1,5,2,5,,false
+ChIJv76aBy7lDDkRilA-kMlhzUQ,Blue Tokai Coffee Roasters | Sector 18 Noida,Noida,Uttar Pradesh,28.568531,77.3249178,4.4,475,5,5,3.4,40,3,3.67,0,,,false
+ChIJl0B_picbDTkRzUhgcsD1C7M,Blue Tokai Coffee Roasters | Dwarka Sector 12,Delhi,Delhi,28.5941579,77.0472052,4.5,472,5,5,4.4,0,2,4,2,4.5,,false
+ChIJP8hhvcLzDzkRXYwBzuOuBRo,Blue Tokai Coffee Roasters | Omaxe New Chandigarh,Mohali,Punjab,30.823206799999998,76.73440339999999,4.9,470,5,5,5,0,2,5,2,5,,false
+ChIJw61DFgDDwjsRPbDsG9eYrzw,Blue Tokai Coffee Roasters | Kharadi,Pune,Maharashtra,18.5538287,73.9496376,4.3,469,5,5,4.2,20,4,4,0,,,false
+ChIJcWFZGLux5zsRbKd4ys8p0k4,Blue Tokai Coffee Roasters | Mira Road,Mira Bhayandar,Maharashtra,19.2950621,72.8674336,4.5,467,5,5,4.4,0,3,4.33,1,5,,false
+ChIJNW-zz68RrjsR3MnDM6_txHM,Blue Tokai Coffee Roasters | Whitefield,Bengaluru,Karnataka,12.9960969,77.69542799999999,4.1,463,5,5,4,20,0,,2,3,,false
+ChIJfftO0Wa35zsRuYZFW6S0S0M,Blue Tokai Coffee Roasters | Borivali West,Mumbai,Maharashtra,19.218459000000003,72.838132,4.5,462,5,5,3.6,20,1,4,3,3.33,,false
+ChIJN0PeHOrR5zsRMLBmqyQfdsw,Blue Tokai Coffee Roasters | Nariman Point,Mumbai,Maharashtra,18.926597299999997,72.82279869999999,4.3,457,5,5,4.8,0,2,5,3,4.67,,false
+ChIJoWFAjCDtDzkRWQLLoZjHSlE,Blue Tokai Coffee Roasters | Chandigarh Sector 26,Chandigarh,Chandigarh,30.726083,76.804889,4.9,453,5,5,5,0,4,5,1,5,,false
+ChIJeSRVPQApCTkRwl9x1ct7BOY,Blue Tokai Coffee Roasters | Race Course,Dehradun,Uttarakhand,30.3159518,78.04977889999999,4.8,451,80,77,5,0,80,5,0,,,false
+ChIJ6UGT6L11AjoRW-slyKF-r7w,Blue Tokai Coffee Roasters | Salt Lake Sector 1,Kolkata,West Bengal,22.5845496,88.400176,4.6,445,100,63,4.91,1,100,4.91,0,,,false
+ChIJN0zV5SG35zsRlCzEJKhCK7w,Blue Tokai Coffee Roasters | Goregaon West,Mumbai,Maharashtra,19.154787,72.843231,4.5,436,99,81,4.73,5.1,99,4.73,0,,,false
+ChIJeVL8GtLjDDkRYkzWfzhtOiA,Blue Tokai Coffee Roasters | Greater Kailash 2,Delhi,Delhi,28.5329129,77.24356,4.5,434,100,53,4.52,8,26,4.77,24,4.21,0.56,false
+ChIJlSDp-f0TrjsR8dZAm2S84Io,Blue Tokai Coffee Roasters | RMZ Ecoworld,Bengaluru,Karnataka,12.9203797,77.6860647,4.3,424,100,50,4.98,0,100,4.98,0,,,false
+ChIJUcJC5ugFDTkRflBKsrztcak,Blue Tokai Coffee Roasters | Janakpuri,Delhi,Delhi,28.6211876,77.082124,4.2,413,100,60,4.32,13,38,4.68,29,4.31,0.37,false
+ChIJYV1XJv-55zsR-TOu3s0O2Vw,Blue Tokai Coffee Roasters | Airoli,Navi Mumbai,Maharashtra,19.143706899999998,72.9906723,4.4,409,100,55,4.64,3,66,4.71,26,4.58,0.14,false
+ChIJ1chrOAAXDTkRRWbKQPK692c,Blue Tokai Coffee Roasters | Elan Miracle,Gurugram,Haryana,28.4154153,76.9638966,4.7,400,60,40,4.77,5,31,4.81,29,4.72,0.08,false
+ChIJ0Wf_4TC35zsRdKRFQ5B-ZYI,Blue Tokai Coffee Roasters | Kandivali East,Mumbai,Maharashtra,19.2143449,72.8715466,4.4,397,60,43,4.78,3.3,60,4.78,0,,,false
+ChIJEZcvFAC_wjsRtq8THS6nDWw,Blue Tokai Coffee Roasters | Kothrud,Pune,Maharashtra,18.506196799999998,73.8174526,4.3,397,40,22,4.55,5,40,4.55,0,,,false
+ChIJsyvQ5n-35zsRSIPHhEMdx58,Blue Tokai Coffee Roasters | Lokhandwala,Mumbai,Maharashtra,19.146604699999997,72.8291991,4.8,394,100,69,4.91,1,100,4.91,0,,,false
+ChIJF_vrTgA_rjsRHRmLbVCjTAA,Blue Tokai Coffee Roasters - RR Nagar,Bengaluru,Karnataka,12.9147616,77.5211417,4.5,394,100,62,4.69,6,98,4.72,2,3,,false
+ChIJjTfRdNbBDDkR-K3Q3oOWj0M,Blue Tokai Coffee Roasters | India Expo Plaza,Greater Noida,Uttar Pradesh,28.458389,77.499333,4.7,390,100,38,4.91,2,100,4.91,0,,,false
+ChIJl24wX3rD5zsRBFqfRkXbxj8,Blue Tokai Coffee Roasters | Seawoods Nerul,Navi Mumbai,Maharashtra,19.0107079,73.0120811,4.4,384,99,58,4.53,7.1,25,4.52,38,4.58,-0.06,false
+ChIJVw7WNgATrjsRoWzWQE_c7Eo,Blue Tokai Coffee Roasters | AECS Layout,Bengaluru,Karnataka,12.963396,77.70965819999999,4.2,377,100,64,4.33,13,87,4.54,13,2.92,1.62,false
+ChIJBUWSxr7rwjsRj_vl04tmlJw,Blue Tokai Coffee Roasters | Tribeca Highstreet,Pune,Maharashtra,18.476518199999997,73.9077135,4.8,376,100,77,4.82,0,100,4.82,0,,,false
+ChIJ_xOtZNYVrjsRwT6S5amoF98,"Blue Tokai Coffee Roasters | Indiranagar, Domlur",Bengaluru,Karnataka,12.9672485,77.6367305,4.3,368,5,5,4.6,0,3,5,2,4,,false
+ChIJGffAq8AXrjsRyxb1tosKssE,Blue Tokai Coffee Roasters | Sadashiva Nagar,Bengaluru,Karnataka,13.0068784,77.57891,4.5,359,100,54,4.55,8,57,4.82,13,4.08,0.75,false
+ChIJj0hvsIb7DDkRmaR1pDp3Mnk,Blue Tokai Coffee Roasters | IHC Indirapuram,Ghaziabad,Uttar Pradesh,28.640193999999997,77.3688394,4.5,351,5,5,4.2,20,1,5,1,5,,false
+ChIJi2N6JOTrwjsRcLSkiz-85Vc,Blue Tokai Coffee Roasters | NIBM Road,Pune,Maharashtra,18.467507899999998,73.901761,4.6,343,5,5,4.8,0,2,5,1,5,,false
+ChIJCwhP8TIVrjsRRuGUjk_knJw,Blue Tokai Coffee Roasters,Bengaluru,Karnataka,12.9337,77.6215,4.7,341,100,19,4.93,1,100,4.93,0,,,false
+ChIJCSJobADdDDkRonjpdj1qVo4,Blue Tokai Coffee Roasters | Omaxe World Street,Faridabad,Haryana,28.386802199999998,77.3537322,4.6,335,100,70,4.9,1,100,4.9,0,,,false
+ChIJgypLvkAXrjsRdIvyeH9110g,Blue Tokai Coffee Roasters | Infantry Road,Bengaluru,Karnataka,12.981152900000001,77.6033715,4.4,335,60,29,4.37,5,21,4.48,19,4.42,0.06,false
+ChIJ8-aTA81BGjkR92OC1ibLPj0,Blue Tokai Coffee Roasters | Modeltown Jalandhar,Jalandhar,Punjab,31.307793399999998,75.57871229999999,4.9,334,20,18,5,0,20,5,0,,,false
+ChIJywSpTAnBwjsRO1MRw0CArLc,Blue Tokai Coffee Roasters | Kalyani Nagar,Pune,Maharashtra,18.5499059,73.89757,4.3,330,5,5,3.6,20,3,3.33,0,,,false
+ChIJs1cLU5PlDDkRr2EWd7Nbcfw,Blue Tokai Coffee Roasters | Sector 50 Noida,Noida,Uttar Pradesh,28.5702313,77.36226959999999,4.5,324,5,5,4.2,0,2,4,0,,,false
+ChIJ0dHgVwAVrjsRdRG_TOgZ3MM,Blue Tokai Coffee Roasters | HSR Layout Sec 7,Bengaluru,Karnataka,12.911841299999999,77.6379461,4.9,321,5,5,4.2,20,2,5,2,3,,false
+ChIJ5_VIVwBxdDkRbCGhu3JzF3w,Blue Tokai Coffee Roasters | Agra,Agra,Uttar Pradesh,27.168622,78.0499646,4.6,315,5,5,4.8,0,2,5,3,4.67,,false
+ChIJ2-vDI1S35zsRapbi60wpHwo,Blue Tokai Coffee Roasters | Malad West,Mumbai,Maharashtra,19.188831,72.8339597,4.3,311,5,5,4.6,0,2,4,1,5,,false
+ChIJFfL_Kwq7wjsROPWQcgT1qXw,Blue Tokai Coffee Roasters | Punawale,Pune,Maharashtra,18.632528,73.74288899999999,4.8,311,5,5,4.4,0,2,5,2,4,,false
+ChIJZYbjdQDrwjsR803u_1O9-BQ,Blue Tokai Coffee Roasters | Bibvewadi,Pune,Maharashtra,18.4749984,73.8599381,4.7,309,5,5,4.2,0,3,4.33,1,3,,false
+ChIJIblSqfEXDTkR-llrohel7AU,Blue Tokai Coffee Roasters | Indiabulls Commercial One 09,Gurugram,Haryana,28.505364,77.0100202,4.8,307,5,5,5,0,3,5,2,5,,false
+ChIJ-9kX1xdzAjoRiF958z7TYps,Blue Tokai Coffee Roasters | Biowonder Ruby,Kolkata,West Bengal,22.5222053,88.4002678,4.7,303,5,5,4.8,0,3,4.67,1,5,,false
+ChIJUQvIfqq5wjsRU7bwjKlLPGE,Blue Tokai Coffee Roasters | Pimple Saudagar,Pune,Maharashtra,18.595751,73.7891389,4.6,302,5,5,5,0,2,5,3,5,,false
+ChIJmdA4ezTJ5zsRxE-I_3Ubkz0,Blue Tokai Coffee Roasters | Seven Bungalows,Mumbai,Maharashtra,19.1252533,72.82237380000001,4.6,293,5,5,4.8,0,4,5,1,4,,false
+ChIJYZnt5j4dDTkRCEAWtGV-ydY,Blue Tokai Coffee Roasters | Aerocity,Delhi,Delhi,28.551253300000003,77.1220046,4.5,291,5,5,3.8,20,3,3.33,1,4,,false
+ChIJacNa-gvxDDkRbCbzFSSC4Dc,Blue Tokai Coffee Roasters | RDC Ghaziabad,Ghaziabad,Uttar Pradesh,28.677556000000003,77.44238899999999,4.7,290,5,5,4.8,0,1,5,2,4.5,,false
+ChIJMcvthuLvDDkRz3RU_xaXgyk,Blue Tokai Coffee Roasters | Central Market Sector 120,Noida,Uttar Pradesh,28.586157,77.3987437,4.7,288,100,75,4.87,3,100,4.87,0,,,false
+ChIJTTqNiYUbDTkRK8e88Aw4OuQ,Blue Tokai Coffee Roasters | Terminal 3,Delhi,Delhi,28.5550838,77.0844015,4.7,286,100,84,4.93,1,100,4.93,0,,,false
+ChIJPSKgrFzJ5zsRtuFPaFNOg5U,Blue Tokai Coffee Roasters | Vileparle East,Mumbai,Maharashtra,19.0969201,72.845963,4.7,283,100,70,4.81,3,83,4.78,17,4.94,-0.16,false
+ChIJo74Ja4Q9rjsRUWsMFPBT9jo,Blue Tokai Coffee Roasters | WTC,Bengaluru,Karnataka,13.015046,77.555987,4.8,279,5,5,4.8,0,4,5,0,,,false
+ChIJhXenHIKp5zsR-0Ot3y3gtCE,Blue Tokai Coffee Roasters | Virar,Vasai-Virar,Maharashtra,19.4596213,72.8083548,4.1,277,80,38,4.33,10,32,4.53,32,4.25,0.28,false
+ChIJXQdvRKO75zsRXAms-q-vKdU,Blue Tokai Coffee Roasters | Acme Ozone,Mumbai,Maharashtra,19.232444299999997,72.97158209999999,4.5,272,100,56,4.22,13,16,4.25,12,4.58,-0.33,true
+ChIJx2MIS40DDTkRORsqu1V2OKY,Blue Tokai Coffee Roasters | Rajouri Garden,Delhi,Delhi,28.649305799999993,77.1210133,4.2,259,40,20,4.2,7.5,36,4.31,4,3.25,,false
+ChIJj2y2OImv5zsRz33ZvK7pf3E,Blue Tokai Coffee Roasters | Vasai,Vasai-Virar,Maharashtra,19.3435186,72.80710169999999,4.4,255,100,57,4.42,10,14,4.57,13,4,0.57,false
+ChIJg3NJ-1cDDTkR3lSwu1i_eOw,Blue Tokai Coffee Roasters | Phoenix Mall of the Millennium,Pune,Maharashtra,18.6007964,73.75687420000001,4.3,251,5,5,4.2,20,1,1,2,5,,false
+ChIJCWjQX7YjDTkR5yWsSwcxgfU,Blue Tokai Coffee Roasters Origins | Ireo Sector 58,Gurugram,Haryana,28.4164638,77.1020087,4.8,249,5,5,4.4,0,2,4,2,5,,false
+ChIJIWAVKwYjDTkR9KH_V1kbK6Y,Blue Tokai Coffee Roasters | Nirvana Courtyard,Gurugram,Haryana,28.414424999999998,77.0656084,4.2,249,5,5,4.2,20,1,5,1,1,,false
+ChIJI_0wOgvBwjsR38LU44Hg5sw,Blue Tokai Coffee Roasters | Aeromall,Pune,Maharashtra,18.5780477,73.90722389999999,4.6,249,5,5,5,0,4,5,1,5,,false
+ChIJeXoEJwBrrjsRCp-1acF7Cmw,Blue Tokai Coffee Roasters | Neeladri Road Cafe,Bengaluru,Karnataka,12.841507,77.647691,4.7,249,5,5,4.6,0,2,5,3,4.33,,false
+ChIJF9MsEoqx5zsRsl4IObGySiA,"Blue Tokai Coffee Roasters | IC Colony, Borivali",Mumbai,Maharashtra,19.2483914,72.8535326,4.4,247,5,5,4.8,0,1,5,2,4.5,,false
+ChIJP_rbc7t3AjoRHz1z9f1l6d4,Blue Tokai Coffee Roasters | Alipore Road,Kolkata,West Bengal,22.522444,88.33066699999999,4.9,246,5,5,4.8,0,3,4.67,2,5,,false
+ChIJIQfLW_39DDkRoOtOI7o5QOo,Blue Tokai Coffee Roasters Origins | Janpath Connaught Place,Delhi,Delhi,28.626972,77.21977799999999,4.7,243,5,5,4.8,0,2,5,3,4.67,,false
+ChIJgVioCOoZDTkRCsCBnlyy_Ug,Blue Tokai Coffee Roasters | Golf Course Road,Gurugram,Haryana,28.4453275,77.10145709999999,4.4,242,5,5,4.8,0,4,4.75,0,,,false
+ChIJRSb9WwBxAjoRQJ55neh4mKw,Blue Tokai Coffee Roasters | Golf Green,Kolkata,West Bengal,22.492317099999998,88.36032159999999,4.4,242,5,5,3,40,1,4,1,1,,false
+ChIJWdVEWBwZDTkRZx-pKLYnAE4,Blue Tokai Coffee Roasters | Ambience Mall,Gurugram,Haryana,28.5033721,77.0963874,4.5,238,5,5,4.8,0,4,4.75,0,,,false
+ChIJFduOVkARrjsR1Rnq5RZUX7o,Blue Tokai Coffee Roasters | Seetharampalya,Bengaluru,Karnataka,12.9824474,77.71216419999999,4.5,236,5,5,4.8,0,3,4.67,2,5,,false
+ChIJbQ6SnVAjDTkRoZfLMrq3gQ4,Blue Tokai Coffee Roasters | AIPL Joy Street,Gurugram,Haryana,28.392094399999998,77.05939579999999,4.5,233,5,5,4.2,20,1,5,1,5,,false
+ChIJd8qBWAC5wjsR0ZDfeMZKACo,Blue Tokai Coffee Roasters | Pimple Nilekh,Pune,Maharashtra,18.580391,73.785141,4.6,233,5,5,4.8,0,4,4.75,1,5,,false
+ChIJJfAXQcTjDDkRFWyMill5mHA,"Blue Tokai Coffee Roasters | Defence Colony, Delhi",Delhi,Delhi,28.5661503,77.23328,4.5,231,5,5,4.6,0,4,5,0,,,false
+ChIJ829PVQLnDDkR_LsfmoaEDrk,Blue Tokai Coffee Roasters | Noida Sector 104,Noida,Uttar Pradesh,28.5420794,77.370002,4.6,231,5,5,4,20,2,4.5,2,5,,false
+ChIJf81hr6EZrjsRFdnfkDucks4,Blue Tokai Coffee Roasters | Phoenix Mall of Asia,Bengaluru,Karnataka,13.0706358,77.5905429,4.5,227,5,5,4.6,0,4,4.5,0,,,false
+ChIJ0bc_sE3jDDkR_7CPIcqaGSA,Blue Tokai Coffee Roasters | East Of Kailash,Delhi,Delhi,28.5594008,77.24159139999999,4.2,224,5,5,3.8,20,3,3.33,0,,,false
+ChIJBeVFmMMjDTkR_E3ck-NBgJ4,Blue Tokai Coffee Roasters | Good Earth Sixty 9,Gurugram,Haryana,28.391143,77.0313372,4.8,218,5,5,4.8,0,1,5,1,4,,false
+ChIJCzGgySDpDDkR6Ard3rW2UPU,Blue Tokai Coffee Roasters | Advant Noida,Noida,Uttar Pradesh,28.5007752,77.4096433,4.7,218,5,5,5,0,5,5,0,,,false
+ChIJ9bIIFAC35zsRhI45xDiCT14,Blue Tokai Coffee Roasters | Goregaon East,Mumbai,Maharashtra,19.1679174,72.8543333,4.5,218,5,5,4.4,0,5,4.4,0,,,false
+ChIJtaAZ7uXlDDkRlxOX0DUXomg,Blue Tokai Coffee Roasters | RCube Noida,Noida,Uttar Pradesh,28.560858999999997,77.35637880000002,4.6,215,5,5,4.2,20,2,3,0,,,false
+ChIJndAgQl_jDDkRcaGGh5NGhQM,Blue Tokai Coffee Roasters | Malviya Nagar,Delhi,Delhi,28.539562999999998,77.2131979,4.5,203,5,5,4.6,0,1,5,2,4.5,,false
+ChIJU7yi2ePP5zsRJyNGaU0VUKw,Blue Tokai Coffee Roasters | Breach Candy,Mumbai,Maharashtra,18.9730983,72.8060192,4.4,199,5,5,4.2,20,2,3.5,1,5,,false
+ChIJrbr_ng49rjsRTiWF1dj7F5Y,Blue Tokai Coffee Roasters | DNR Yashwantpur,Bengaluru,Karnataka,13.025967999999999,77.545936,4.9,199,5,5,4.8,0,4,4.75,1,5,,false
+ChIJAfeHIwDJ5zsRsbWcnDublOQ,Blue Tokai Coffee Roasters,Mumbai,Maharashtra,19.120694399999998,72.8638512,4.7,198,5,5,4.8,0,3,4.67,2,5,,false
+ChIJta3vD7vrDDkRIVPlfm7DT2o,Blue Tokai Coffee Roasters | Sun Twilight,Greater Noida,Uttar Pradesh,28.478031299999998,77.5264444,4.9,196,5,5,4.4,0,3,4.67,1,5,,false
+ChIJXahQnB655zsRtrPWBBETnk0,Blue Tokai Coffee Roasters | Mulund,Mumbai,Maharashtra,19.1599409,72.94549719999999,4.6,196,5,5,4.4,0,3,4.33,1,4,,false
+ChIJ3_mPQ9p3AjoRMztJb4-8cI4,Blue Tokai Coffee Roasters | Phool Bagan,Kolkata,West Bengal,22.576916699999998,88.3910833,4.7,196,5,5,4.8,0,4,4.75,1,5,,false
+ChIJ3W9qI2gTrjsRNeUeZKrRmIU,Blue Tokai Coffee Roasters | Karthik Nagar,Bengaluru,Karnataka,12.9622087,77.7014504,4.5,192,5,5,3.4,20,3,3.67,0,,,false
+ChIJY4BnEmUZDTkRK7PLwZmsKjY,Blue Tokai Coffee Roasters | Global Foyer,Gurugram,Haryana,28.511583299999998,77.0396944,4.8,187,5,5,4.6,0,1,3,3,5,,false
+ChIJQ-NoQ2bP5zsRsWfanwq4feU,Blue Tokai Coffee Roasters | Phoenix Palladium,Mumbai,Maharashtra,18.994746499999998,72.82411549999999,4.3,187,5,5,4,20,3,3.67,2,4.5,,false
+ChIJLUCqEX8ZDTkRL-5OdTq6GVk,Blue Tokai Coffee Roasters | Vatika Atrium,Gurugram,Haryana,28.4401782,77.1020334,4.5,184,5,5,4.4,0,4,4.5,1,4,,false
+ChIJoak5OC2VyzsR4NNMU0yGPuA,Blue Tokai Coffee Roasters | Lanco Hills,Hyderabad,Telangana,17.412346,78.368152,4.6,184,5,5,4.4,0,2,4.5,3,4.33,,false
+ChIJ8_Q6bwDP5zsReDnK2mUHrU0,Blue Tokai Coffee Roasters | Kohinoor Square Dadar,Mumbai,Maharashtra,19.024665199999998,72.84199579999999,4.3,181,5,5,4,20,1,4,3,3.67,,false
+ChIJz822dQDjDDkR8UNQdCkce1Q,Blue Tokai Coffee Roasters | Lajpat Nagar,Delhi,Delhi,28.5674985,77.2466731,4.8,180,5,5,4.8,0,4,5,0,,,false
+ChIJX1GmVQCVyzsRNv1IpRqzZHA,Blue Tokai Coffee Roasters | Gandipet,Hyderabad,Telangana,17.390028,78.325583,4.2,179,5,5,3,20,0,,0,,,false
+ChIJ1U_NiAPhDDkRSjkKTKcv2MY,Blue Tokai Coffee Roasters,Delhi,Delhi,28.532962299999998,77.2432864,4.4,175,5,5,2.4,60,3,2.33,1,1,,false
+ChIJmxbx4a7R5zsRCp6WeAnmSvk,"Blue Tokai Coffee Roasters | New Excelsior Cinema, Fort",Mumbai,Maharashtra,18.93767,72.8334744,4.3,173,5,5,5,0,4,5,0,,,false
+ChIJAXFVhy3J5zsRIui15i7MCuI,Blue Tokai Coffee Roasters | Khar 4th Road,Mumbai,Maharashtra,19.0715574,72.83931419999999,4.8,172,5,5,5,0,2,5,2,5,,false
+ChIJBfayvrR1AjoR87nHZzYGYjw,Blue Tokai Coffee Roasters | Infinity Think Tank,Kolkata,West Bengal,22.5691608,88.4318062,4.8,171,5,5,5,0,3,5,2,5,,false
+ChIJx0qgDkvBwjsR65Epkb-72gw,Blue Tokai Coffee Roasters | Magarpatta,Pune,Maharashtra,18.5201945,73.93180559999999,4.7,169,5,5,5,0,5,5,0,,,false
+ChIJaegK7wGbyzsRV4mhg4mPQ6E,Blue Tokai Coffee Roasters | Sainikpuri,Hyderabad,Telangana,17.4900453,78.53902790000001,4.7,165,5,5,3.4,20,2,4,3,3,,false
+ChIJ20-Gke7H5zsRTHpPVs8tn0Y,Blue Tokai Coffee Roasters | Chembur Diamond Garden,Mumbai,Maharashtra,19.054071399999998,72.8988932,4.3,155,5,5,4,20,2,4,2,3.5,,false
+ChIJSVoxLe65wjsRIx7VHRz-gAc,Blue Tokai Coffee Roasters | Phoenix Marketcity Kurla,Mumbai,Maharashtra,19.086616199999998,72.8897015,4.4,154,5,5,4.6,0,2,5,1,4,,false
+ChIJeQk9QzrnDDkRB0OcReY6rYU,Blue Tokai Coffee Roasters | RPS Faridabad,Faridabad,Haryana,28.472444499999998,77.3041944,4.9,153,5,5,5,0,4,5,1,5,,false
+ChIJc0xvDgDB5zsRNNJ3LNoGb9U,Blue Tokai Coffee Roasters | Aurum Square,Thane,Maharashtra,19.120244,73.0070664,4.4,152,5,5,4.8,0,2,4.5,2,5,,false
+ChIJZz-6IlUXrjsRi1si_Ivx9zk,Blue Tokai Coffee Roasters | UB City Table Spaces,Bengaluru,Karnataka,12.971749299999999,77.5943879,4.6,149,5,5,4.4,0,3,4.33,1,4,,false
+ChIJveAqRwABDTkRDbBsWtlRXHc,Blue Tokai Coffee Roasters | Rohini Sector 14,Delhi,Delhi,28.715894199999994,77.13515919999999,4.3,147,5,5,3.8,20,1,5,3,3.67,,false
+ChIJ1YN-uEojDTkRMT8lIkjqwB0,Blue Tokai Coffee Roasters | AIPL Joy Central,Gurugram,Haryana,28.4050719,77.0605578,4.7,146,5,5,4.6,0,2,5,1,4,,false
+ChIJi7o538HH5zsRHY6IeMsuAyI,Blue Tokai Coffee Roasters | Nahar,Mumbai,Maharashtra,19.112744799999998,72.89750819999999,4.5,145,5,5,4.8,0,2,5,0,,,false
+ChIJS3YgIIWTyzsRGqF46E808f4,Blue Tokai Coffee Roasters | Gachibowli,Hyderabad,Telangana,17.4421564,78.3584654,4.4,145,5,5,5,0,3,5,2,5,,false
+ChIJYRtF6kL9DDkRbNJthPknNHU,Blue Tokai Coffee Roasters | Connaught Place H Block,Delhi,Delhi,28.6344444,77.2173889,4.3,144,5,5,4.4,0,2,5,2,4,,false
+ChIJeUd4P0CTyzsRsU4lbgbvoAk,Blue Tokai Coffee Roasters | Jubilee Enclave,Hyderabad,Telangana,17.455721999999998,78.37350099999999,4.4,144,5,5,3.6,0,1,3,3,3.67,,false
+ChIJZQ64hx_vDDkRsDa4v78CbA8,Blue Tokai Coffee Roasters | PKS Town Central,Noida,Uttar Pradesh,28.604944,77.448306,4.7,141,5,5,4.8,0,2,5,2,4.5,,false
+ChIJFSN05AoTrjsR0PTHn-vlsXo,Blue Tokai Coffee Roasters | Divyashree Republic Of Whitefield,Bengaluru,Karnataka,12.970830999999999,77.72554099999999,4.6,141,5,5,5,0,2,5,1,5,,false
+ChIJURezQAC_wjsRVX3Enl8G0kY,Blue Tokai Coffee Roasters | Aundh,Pune,Maharashtra,18.5536471,73.8072909,4.4,140,5,5,4.2,20,2,3.5,1,5,,false
+ChIJd_uQUDbJ5zsRSI8H7wbTPuM,Blue Tokai Coffee Roasters | Vile Parle West Mumbai,Mira Bhayandar,Maharashtra,19.1026588,72.84267609999999,4.9,139,5,5,5,0,5,5,0,,,false
+ChIJh9TQALLhDDkRzf0X6WoSNBY,Blue Tokai Coffee Roasters - New Friends Colony,Delhi,Delhi,28.561369400000004,77.2687942,4.3,138,5,5,4.8,0,1,5,2,5,,false
+ChIJ2yLQYrXH5zsR_0cdhvuB9H8,Blue Tokai Coffee Roasters | Ghatkopar,Mumbai,Maharashtra,19.074500999999998,72.9061667,4.3,138,5,5,4.6,0,3,4.33,1,5,,false
+ChIJbRVeNwCRyzsR-UrNQTfQswM,Blue Tokai Coffee Roasters Origins | Jubilee Hills,Hyderabad,Telangana,17.4361771,78.402377,4.4,133,5,5,4,20,1,5,3,3.33,,false
+ChIJK0enpsOXyzsRM6b7wYcMiTM,Blue Tokai Coffee Roasters Origins | Banjara Hills,Hyderabad,Telangana,17.412738,78.42384799999999,4.6,132,5,5,4.8,0,2,5,3,4.67,,false
+ChIJ_2yXp7QjDTkRalRcXyTMOP4,Blue Tokai Coffee Roasters | Spaze Boulevard,Gurugram,Haryana,28.418557699999997,77.0407884,4.6,131,5,5,4.8,0,5,4.8,0,,,false
+ChIJEbRzqUndDDkRMmK8eNvVlhE,Blue Tokai Coffee Roasters | Faridabad Sector 15,Faridabad,Haryana,28.395000999999997,77.322972,4.6,127,5,5,4.2,20,2,3,2,5,,false
+ChIJYaByXLsDDTkRGny_xDOIybI,Blue Tokai Coffee Roasters | Netaji Subhash Place,Delhi,Delhi,28.693796999999996,77.1498196,4.2,126,5,5,4.2,20,1,5,3,3.67,,false
+ChIJy3xHW_sbDTkRkEABkLd_tAo,Blue Tokai Coffee Roasters | Dwarka Sector 16B,Delhi,Delhi,28.602828,77.0148684,4.7,125,5,5,5,0,0,,5,5,,false
+ChIJzf6vbjPD5zsRBszZQ4ohfoE,Blue Tokai Coffee Roasters | Kharghar,Panvel,Maharashtra,19.030126,73.0651747,4,125,5,5,4,0,2,5,1,3,,false
+ChIJg7vRiG-5wjsR5pQE5MQgwg4,Blue Tokai Coffee Roasters | Balewadi,Pune,Maharashtra,18.5792194,73.7786986,4.9,123,5,5,5,0,5,5,0,,,false
+ChIJnT0EAQAZDTkRQp4YxfSAgPA,Blue Tokai Coffee Roasters | ROF Portico,Gurugram,Haryana,28.4530051,77.0822881,4.5,122,5,5,4.8,0,4,4.75,0,,,false
+ChIJ2-p0UrkZDTkRT0x6scYTtHI,Blue Tokai Coffee Roasters | Cyber Hub,Gurugram,Haryana,28.4951464,77.0886317,4.4,121,5,5,4.2,20,2,5,2,3,,false
+ChIJc9qgPnbjDDkRRVGTrBe-uoc,Blue Tokai Coffee Roasters | Members Only,Delhi,Delhi,28.598065000000002,77.2051104,4.3,121,5,5,4.4,0,0,,0,,,false
+ChIJafRXf3O55zsRRz4oWbQOnCA,Blue Tokai Coffee Roasters | Panch Pakadi,Thane,Maharashtra,19.193671,72.965561,4.6,117,5,5,5,0,1,5,4,5,,false
+ChIJcVOpVsm55zsR6-vH5ePZLS4,Blue Tokai Coffee Roasters | Kalpataru Park City,Mumbai,Maharashtra,19.230190999999998,72.990006,4.5,116,5,5,4.4,0,0,,4,4.5,,false
+ChIJMY8-uvc9DTkRlClwDeSf7VM,Blue Tokai Coffee Roasters | AMB Selfie Street,Gurugram,Haryana,28.407251,76.922194,4.9,115,5,5,5,0,3,5,2,5,,false
+ChIJ22fNU5G7wjsRAgXtKptw6jM,Blue Tokai Coffee Roasters | VTP AETHEREUS Mahalunge,Pune,Maharashtra,18.5669246,73.7344753,4.7,115,5,5,4.8,0,2,5,3,4.67,,false
+ChIJGz-COZHBDDkRxQtNjTxt3D8,Blue Tokai Coffee Roasters | Bhutani City Center 150,Noida,Uttar Pradesh,28.430444,77.479861,4.8,113,5,5,5,0,4,5,1,5,,false
+ChIJkWcP8egVrjsRdTLPayE8Uvk,Blue Tokai Coffee Roasters | South Forum,Bengaluru,Karnataka,12.888164999999999,77.56314499999999,4.2,110,5,5,3.6,20,2,3,2,4,,false
+ChIJWRJbjzK55zsRhkw7-thYi0c,Blue Tokai Coffee Roasters | Mira Bhayander Link Road,Mira Bhayandar,Maharashtra,19.2790575,72.8780365,4.7,109,5,5,5,0,3,5,2,5,,false
+ChIJ00OtLwA9DTkRMWImRt45IA0,Blue Tokai Coffee Roasters | VLPL Sector 83,Gurugram,Haryana,28.397171000000004,76.963501,4.7,106,5,5,4.8,0,2,5,1,5,,false
+ChIJbbyMtr_hDDkR-VoXhx9ZUZw,Blue Tokai Coffee Roasters | Saket Community Centre,Delhi,Delhi,28.5229167,77.207751,4.4,99,5,5,3.2,40,2,5,0,,,false
+ChIJq1kIqtLBwjsRi1IGuycSYJ4,Blue Tokai Coffee Roasters | Market Yard,Pune,Maharashtra,18.489751,73.86283329999999,4.6,94,5,5,4.6,0,5,4.6,0,,,false
+ChIJV7aL1nQdDTkRvGD4rnsLvu0,Blue Tokai Coffee Roasters | Ambience Mall Vasant Kunj,Delhi,Delhi,28.5413882,77.1551319,4.6,89,5,5,3.4,20,2,3,2,4,,false
+ChIJ9VeYSwDJ5zsR7OpRIAdKQ50,Blue Tokai Coffee Roasters | Maker Maxity,Mumbai,Maharashtra,19.0541103,72.8504073,4.6,89,5,5,4.6,0,3,4.33,1,5,,false
+ChIJDUZ-bjgVrjsRXhkrZ7fIF18,Blue Tokai Coffee Roasters| Vijaya Bank BTM layout,Bengaluru,Karnataka,12.8872887,77.6104084,4.9,89,5,5,4,20,5,4,0,,,false
+ChIJrzAT0xsDDTkRSNDNxIw1cZg,Blue Tokai Coffee Roasters | Model Town,Delhi,Delhi,28.708760299999998,77.1911159,4.6,88,5,5,4.6,0,3,5,1,5,,false
+ChIJxzLdeADP5zsR9YMDXERaYnk,Blue Tokai Coffee Roasters | One World Center,Mumbai,Maharashtra,19.0065404,72.8330375,4.7,87,5,5,4.8,0,2,4.5,2,5,,false
+ChIJs6tyk7kfDTkRrtTcw5SCzCs,Blue Tokai Coffee Roasters | Vasant Kunj Sector B,Delhi,Delhi,28.524638999999997,77.159194,4.3,86,5,5,3.8,20,4,3.5,0,,,false
+ChIJkY_qdxg9DTkRglRPOhafhpU,Blue Tokai Coffee Roasters | Felix Plaza,Gurugram,Haryana,28.383347399999998,76.9657423,4.7,80,5,5,5,0,2,5,2,5,,false
+ChIJfzW1C0QTrjsRIgxneT-0ljc,Blue Tokai Coffee Roasters | DivyaSree 77 Town Centre,Bengaluru,Karnataka,12.949102,77.690287,4.7,80,5,5,4.8,0,5,4.8,0,,,false
+ChIJO4kwvd3vDDkRRIiY9xaGZJM,Blue Tokai Coffee Roasters | Golden I,Greater Noida,Uttar Pradesh,28.5904077,77.4324444,4.8,79,5,5,5,0,4,5,1,5,,false
+ChIJgbslGwDjDDkRCFzD91OUCxE,Blue Tokai Coffee Roasters | Kalkaji,Delhi,Delhi,28.5407855,77.25675249999999,4.7,78,5,5,5,0,2,5,2,5,,false
+ChIJcS-NjhkjDTkRwJyTn2kBjkc,"Blue Tokai Coffee Roasters | Metro World Mall, Gurgaon",Gurugram,Haryana,28.4288478,77.0996876,4.6,74,5,5,3.4,40,3,3.67,2,3,,false
+ChIJX8qAwBiTyzsR1WiJ2-Fywp0,Blue Tokai Coffee Roasters | Knowledge Park,Hyderabad,Telangana,17.4303723,78.3789127,4.1,71,5,5,3.6,20,2,3,2,4.5,,false
+ChIJ48DaCAAfDTkRMEEuB4X4bMY,Blue Tokai Coffee Roasters | Sultanpur,Delhi,Delhi,28.500600499999997,77.16635939999999,4.6,70,5,5,4.6,0,1,5,0,,,false
+ChIJj3H3M9vjDDkR4AVnof58qdA,Blue Tokai Coffee Roasters | Panchsheel Park,Delhi,Delhi,28.548051899999997,77.2114764,4.5,70,5,5,4.2,20,3,3.67,1,5,,false
+ChIJlzFCSiIjDTkRhswoW1NP8SA,Blue Tokai Coffee Roasters | M3M Paragon 57,Gurugram,Haryana,28.418263699999997,77.0814912,4.9,70,5,5,5,0,5,5,0,,,false
+ChIJ4y7hh9DXDzkRnIelVk3lT2U,Blue Tokai Coffee Roasters | Silicon Courtyard Mohali,Mohali,Punjab,30.333620999999994,76.494271,5,70,5,5,5,0,5,5,0,,,false
+ChIJJ43yU4S7wjsR-VnQTmfHEww,"Blue Tokai Coffee Roasters | Hinjawadi, Pune",Pune,Maharashtra,18.5950719,73.72654279999999,4.9,68,5,5,5,0,5,5,0,,,false
+ChIJE-PQsI8ZDTkRpXvBdVg_feU,Blue Tokai Coffee Roasters | DLF Galleria 1st Floor,Gurugram,Haryana,28.467575999999998,77.0823386,4.6,67,5,5,4.6,0,0,,3,4.67,,false
+ChIJUwqMMYkBDTkR5pmcytBGUvg,Blue Tokai Coffee Roasters | Rohini Sector 11,Delhi,Delhi,28.733262699999997,77.1111109,4.7,65,5,5,4.8,0,1,5,1,5,,false
+ChIJz5CbWwADDTkR8ND_PmFY-g4,Blue Tokai Coffee Roasters | Shalimar Bagh,Delhi,Delhi,28.701934400000003,77.1660302,4.5,64,5,5,4.2,20,2,3,1,5,,false
+ChIJ9-SSUja35zsRJVRZqTwQ8So,"Blue Tokai Coffee Roasters | Ashok Nagar, Kandivali",Mumbai,Maharashtra,19.1967161,72.85784149999999,4.8,64,5,5,4.8,0,2,5,1,4,,false
+ChIJH2M5q4IdrjsRXTT2OuPcCb4,Blue Tokai Coffee Roasters | Terminal 1 Bangalore,Bengaluru,Karnataka,13.1999191,77.7092569,4.9,59,5,5,5,0,4,5,1,5,,false
+ChIJoa_chO7jDDkRkdRA0B6k-qI,Blue Tokai Coffee Roasters | Mehar Chand Market,Delhi,Delhi,28.583111,77.226751,4.5,58,5,5,4,20,1,5,4,3.75,,false
+ChIJ0Q5z2OAfDTkRno2_coUWHxI,Blue Tokai Coffee Roasters | Origins-The Crescent,Delhi,Delhi,28.524617199999998,77.1905572,4.9,55,5,5,5,0,2,5,3,5,,false
+ChIJ8RhvhnkdDTkRSaWmKbZQWsw,Blue Tokai Coffee Roasters | World Mark Aerocity,Delhi,Delhi,28.5522586,77.1243346,4.8,53,5,5,4.6,0,2,4,3,5,,false
+ChIJ7dj_cewDDTkRLbl-6zBuaX8,Blue Tokai Coffee Roasters | DLF Midtown Plaza,Delhi,Delhi,28.663095400000003,77.15326499999999,5,53,5,5,5,0,2,5,3,5,,false
+ChIJm_H_pmoVrjsR3HZ4ZOn4j_0,Blue Tokai Coffee Roasters | Phoenix JP Nagar,Bengaluru,Karnataka,12.8842704,77.5829273,4.2,51,5,5,2,60,4,1.5,1,4,,false
+ChIJTdC8xs0fDTkRojBeJTmT1Ww,Blue Tokai Coffee Roasters | Summit Plaza,Gurugram,Haryana,28.446444,77.10605600000001,4.8,49,5,5,5,0,5,5,0,,,false
+ChIJu8-j6O_J5zsRa4psgDY6bUg,"Blue Tokai Coffee Roasters | Krishna Curve, Santacruz West",Mumbai,Maharashtra,19.084861,72.834811,4.6,48,5,5,5,0,2,5,2,5,,false
+ChIJSdDgY1AZDTkRkrWJJw3XwkA,Blue Tokai Coffee Roasters | DLF Cyber Park,Gurugram,Haryana,28.502722,77.090639,4.7,46,5,5,5,0,5,5,0,,,false
+ChIJ2_5_E7TP5zsRbq6KWJKRpWI,Blue Tokai Coffee Roasters | One International Center,Mumbai,Maharashtra,19.010455699999998,72.83534999999999,4.5,44,5,5,4,20,1,5,0,,,false
+ChIJ-0XSP4LZDDkRfD6EE9vHy2E,Blue Tokai Coffee Roasters | Central Ikon,Noida,Haryana,28.315410999999997,77.214961,4.9,43,5,5,4.8,0,5,4.8,0,,,false
+ChIJAxvDb6rnDDkRqS44ap4pJB8,Blue Tokai Coffee Roasters | Noida Crossword,Noida,Uttar Pradesh,28.531723799999998,77.3616954,4.1,43,5,5,3.6,40,1,2,0,,,false
+ChIJQ6lfFgDBwjsRqbDBSoigH8Y,"Blue Tokai Coffee Roasters | KOPA Mall, Pune",Pune,Maharashtra,18.5384024,73.9077953,4.1,43,5,5,2.2,80,1,5,0,,,false
+ChIJvSLK-VPjDDkRJokdSa3Jwjo,Blue Tokai Coffee Roasters | AIPL Legacy,Delhi,Delhi,28.552287999999997,77.2669578,4.7,36,5,5,4.2,20,0,,3,3.67,,false
+ChIJ-dpl9v8ZDTkRx_HiWEih6GE,Blue Tokai Coffee Roasters | DLF Downtown 4,Gurugram,Haryana,28.503305599999997,77.09597219999999,4.9,33,5,5,5,0,2,5,2,5,,false
+ChIJz8yipYwDDTkRJy8k4pFSpAw,Blue Tokai Coffee Roasters | Rajouri Garden,Delhi,Delhi,28.6494417,77.12093329999999,3.8,33,5,5,2.8,40,4,2.5,0,,,false
+ChIJgV0NtoXnDDkRBlDZ69XZBmg,Blue Tokai Coffee Roasters | Apollo Jasola,Delhi,Delhi,28.5412073,77.28357430000001,4.2,29,5,5,3.2,40,1,2,2,3.5,,false
+ChIJr9Pf17rP5zsREYBXXWlOudc,Blue Tokai Coffee Roasters | Prabhadevi,Mumbai,Maharashtra,19.0167456,72.8292993,4,28,5,5,3.4,20,1,4,2,3.5,,false
+ChIJFWuhooTvDDkR-hu2K2ojSJM,Blue Tokai Coffee Roasters | Grandthum,Noida,Uttar Pradesh,28.5848056,77.44285479999999,4.8,27,5,5,5,0,5,5,0,,,false
+ChIJ5TUJQQCTyzsRyfEWaI1UTrA,Blue Tokai Coffee Roasters | Kondapur,Hyderabad,Telangana,17.467703999999998,78.3353554,4.2,26,5,5,4.8,0,5,4.8,0,,,false
+ChIJC7a4NMMfDTkRUGoLEziAbfM,Blue Tokai Coffee Roasters | Chhatarpur,Delhi,Delhi,28.5055148,77.18521559999999,3.9,23,5,5,2.8,60,0,,0,,,false
+ChIJvbYSagAdDTkRUL-F-ll9Ryw,blue tokai Coffee Roasters,Delhi,Delhi,28.563843799999997,77.1563286,4.3,20,5,5,4.8,0,1,5,2,5,,false
+ChIJ_ZukjI7vDDkRQYNotwG-4uQ,Blue Tokai Coffee Roasters | Boulevard Walk,Ghaziabad,Uttar Pradesh,28.607332999999997,77.4332501,4.3,17,5,5,5,0,4,5,1,5,,false
+ChIJz2EvTlztyzsR4q5NlMx9wQY,Blue Tokai Coffee Roasters | Tellapur,Hyderabad,Telangana,17.4488756,78.2821912,3.4,17,5,5,2.6,60,5,2.6,0,,,false
+ChIJw3RwY1sXrjsRcsQMe4AA1bY,Blue Tokai Coffee Roasters | Azure,Bengaluru,Karnataka,13.055413999999999,77.593952,4.7,15,5,5,4.2,20,5,4.2,0,,,false
+ChIJt9S3YMyRyzsRsNH4hniUdaM,Blue Tokai Coffee Roasters | Somajiguda,Hyderabad,Telangana,17.426593999999998,78.457611,4.3,15,5,5,3.4,20,4,3.25,1,4,,false
+ChIJgXh37IzDwjsRTJ5f8YROrsE,Blue Tokai Coffee Roasters | Freedom Highstreet,Pune,Maharashtra,18.509805000000004,73.941069,5,9,5,5,5,0,5,5,0,,,false
+ChIJqXwMeDMZDTkRBeSR-_OuURc,Blue Tokai Coffee (Base Kitchen),Gurugram,Haryana,28.5065168,77.086608,5,7,5,2,5,0,3,5,1,5,,false
+ChIJdSVbAlIZrjsRl2eR6Ok80tw,Blue Tokai Coffee Roasters | Yelahanka,Bengaluru,Karnataka,13.0977702,77.5881333,4,7,5,5,4.2,20,5,4.2,0,,,false
+ChIJZ7htVwDjmzkRtDXtmO8XjCk,Blue Tokai Cafe Roasters,Lucknow,Uttar Pradesh,26.8606737,81.01051609999999,5,6,5,2,5,0,1,5,2,5,,false
+ChIJX1VTJmDlDDkRpqmxxGZKHUs,Blue Tokai Coffee Roasters,Noida,Uttar Pradesh,28.6280593,77.37532449999999,5,5,5,4,5,0,5,5,0,,,false
+ChIJHwAiOOy9yzsR_ehYf6e-7-g,Blue Tokai Coffee Roasters | HYD Airport,Hyderabad,Telangana,17.237941,78.4295198,4.2,5,5,3,4.2,20,1,5,3,3.67,,false
+ChIJDWOpZP_jmzkRb4YKhowLXkU,Blue Tokai Coffee Roasters,Lucknow,Uttar Pradesh,26.8083101,81.01204469999999,4.8,5,5,3,4.8,0,5,4.8,0,,,false
+ChIJRzC8QEHR5zsRMYy_zIaBFOE,"Blue Tokai Coffee Roasters | Colaba, Mumbai",Mumbai,Maharashtra,18.9149536,72.824849,5,2,2,1,5,0,2,5,0,,,false
+ChIJAeBDpeLDwjsRzHsXMzjY484,Blue Tokai Coffee Roasters|Riverfront Kharadi,Pune,Maharashtra,18.5376361,73.93661449999999,5,1,1,0,5,0,1,5,0,,,false
+ChIJhXbJ0TW_wjsRAWpXzAtaBY8,Blue Tokai Coffee Roasters | Flow Bavdhan,Pune,Maharashtra,18.504822000000004,73.76486299999999,,0,0,0,,,0,,0,,,false
+ChIJs3Og3s8NrjsRKxN6CawnKig,Blue Tokai Coffee Roasters| Nexus Whitefield,Bengaluru,Karnataka,12.9599114,77.747466,,0,0,0,,,0,,0,,,false
+ChIJQa_nulebyzsRcROoCfw_lRY,Blue Tokai Coffee Roasters | Club Emporio Secunderabad,Hyderabad,Telangana,17.454487,78.497742,,0,0,0,,,0,,0,,,false

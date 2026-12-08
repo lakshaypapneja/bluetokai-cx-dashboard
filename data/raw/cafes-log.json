@@ -1,0 +1,435 @@
+{
+  "run_date": "2026-12-08T09:42:37.424Z",
+  "tool": "Google Places API (New) — places:searchText v1",
+  "queries_count": 62,
+  "failed_queries": [],
+  "raw_unique_places_found": 258,
+  "cafes_kept": 245,
+  "places_dropped": 13,
+  "dropped_summary": {
+    "office_or_warehouse": 2,
+    "non_bluetokai_name": 10,
+    "permanently_closed": 1
+  },
+  "dropped_items": [
+    {
+      "place_id": "ChIJm2RNOWXhDDkR9VWy3c-3epY",
+      "title": "Blue Tokai Coffee Roasters | Corporate Office",
+      "address": "Khasra No 258, Saidulajab Lane No 3, Saiyad Ul Ajaib, Extn, Saket, Sainik Farm, New Delhi, Delhi 110030",
+      "reason": "office_or_warehouse"
+    },
+    {
+      "place_id": "ChIJedyVU-vA1DsRMXQ-cCiQ6vs",
+      "title": "Corridor Seven Coffee Roasters",
+      "address": "Temple Bazar Road Opp. St Francis Xavier Church, near Ghugre vada pao, inside khushboo flowers lane, Sitabuldi, Nagpur, Maharashtra 440012",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJ0SxHPOrB1DsRovas_8D-G9Y",
+      "title": "Corridor Seven Coffee Roasters - Dharampeth",
+      "address": "392, Khare Town, Dharampeth, Nagpur, Maharashtra 440010",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJrQ2mmj8JGToR_LPc631HLtg",
+      "title": "Select by Kruti Coffee",
+      "address": "Kruti Coffee, Plot No 13, HP filling station, 14, Nandankanan Rd, opposite to Trishna Apartment, Adarsh Vihar, Phase-II, Patia, Bhubaneswar, Odisha 751024",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJ5SmXLKy1bTkR0NPsnRLU_mI",
+      "title": "Blue Tokai Coffee | Jaipur",
+      "address": "A-5, First Floor, Inside Suryavanshi Pearl, Sardar Patel Marg, near Chomuhouse Circle, C Scheme, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302001",
+      "reason": "permanently_closed"
+    },
+    {
+      "place_id": "ChIJd97n1urlZzkRqDENUKZEjnk",
+      "title": "Aosa Cafe - Bakehouse & Roastery",
+      "address": "42/A, near UIT Circle, Fatehpura, Panchwati, Udaipur, Rajasthan 313004",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJAVr0AeeFXjkRcHxpfGJkktQ",
+      "title": "Roastery Cultúr - The Coffee Company",
+      "address": "41 Spring Field Row House, Judges Bunglow Rd, near Amul Auda Garden, Bodakdev, Ahmedabad, Gujarat 380054",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJoQo8JOaEXjkR3s-Ojqz6K7c",
+      "title": "The Project Cafe",
+      "address": "Yellow House, 7, Tarek Mehta Marg, Ambawadi, Ahmedabad, Gujarat 380015",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJZXXqvDWFXjkRyxXgeLaAzKY",
+      "title": "Kaffa Coffee Roasters",
+      "address": "Kaffa Coffee Roasters oppo Atira, IIM Rd, near Apang Manav Mandal, Panjara Pol, Ambawadi, Ahmedabad, Gujarat 380015",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJQbg-pkyFXjkRAZWImkuyOio",
+      "title": "Mainline Coffee",
+      "address": "GF-001, Aeon Complex, Vijay Cross Rd, near HDFC Bank, Roads, Navrangpura, Ahmedabad, Gujarat 380009",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJ3-T2xSabXjkRbQYdknjfk-k",
+      "title": "The Dark Roast",
+      "address": "Showroom 'P, Mondeal Square, Sarkhej - Gandhinagar Hwy, beside nexa showroom, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJd-9Knm9P4DsRYoFGo_6VSuM",
+      "title": "Blue Can Coffee",
+      "address": "G-88 silver business point, VIP Cir, Utran, Surat, Gujarat 394105",
+      "reason": "non_bluetokai_name"
+    },
+    {
+      "place_id": "ChIJiyZ6Dk0ZDTkRzC2OG8dBSoE",
+      "title": "Blue Tokai Office",
+      "address": "320, Phase II, Udyog Vihar, Sector 20, Gurugram, Haryana 122016",
+      "reason": "office_or_warehouse"
+    }
+  ],
+  "cafes_by_city": {
+    "Mumbai": 36,
+    "Mohali": 5,
+    "Delhi": 45,
+    "Bengaluru": 30,
+    "Chandigarh": 3,
+    "Gurugram": 26,
+    "Noida": 13,
+    "Kolkata": 16,
+    "Pune": 24,
+    "Panchkula": 1,
+    "Dehradun": 3,
+    "Zirakpur": 2,
+    "Ludhiana": 2,
+    "Navi Mumbai": 3,
+    "Thane": 3,
+    "Ambala": 1,
+    "Mira Bhayandar": 3,
+    "Greater Noida": 3,
+    "Ghaziabad": 3,
+    "Faridabad": 3,
+    "Jalandhar": 1,
+    "Agra": 1,
+    "Vasai-Virar": 2,
+    "Hyderabad": 13,
+    "Panvel": 1,
+    "Lucknow": 2
+  },
+  "total_google_review_count_sum": 79267,
+  "query_logs": [
+    {
+      "query": "Blue Tokai Coffee Roasters New Delhi",
+      "returned": 60,
+      "new_unique": 60
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters South Delhi",
+      "returned": 60,
+      "new_unique": 9
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters North Delhi",
+      "returned": 44,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters West Delhi",
+      "returned": 36,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters East Delhi",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Gurugram",
+      "returned": 31,
+      "new_unique": 4
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Gurgaon",
+      "returned": 30,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Noida",
+      "returned": 9,
+      "new_unique": 9
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Greater Noida",
+      "returned": 15,
+      "new_unique": 7
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Faridabad",
+      "returned": 3,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Ghaziabad",
+      "returned": 5,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Mumbai",
+      "returned": 50,
+      "new_unique": 48
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Bandra Mumbai",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Andheri Mumbai",
+      "returned": 5,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Lower Parel Mumbai",
+      "returned": 3,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters South Mumbai",
+      "returned": 35,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Powai Mumbai",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Navi Mumbai",
+      "returned": 5,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Thane",
+      "returned": 4,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Pune",
+      "returned": 24,
+      "new_unique": 24
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Nagpur",
+      "returned": 14,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Nashik",
+      "returned": 2,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Bengaluru",
+      "returned": 30,
+      "new_unique": 30
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Koramangala Bengaluru",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Indiranagar Bengaluru",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Whitefield Bengaluru",
+      "returned": 3,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters HSR Layout Bengaluru",
+      "returned": 2,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Jayanagar Bengaluru",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Mysuru",
+      "returned": 4,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Mangaluru",
+      "returned": 24,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Hyderabad",
+      "returned": 13,
+      "new_unique": 13
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Banjara Hills Hyderabad",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Gachibowli Hyderabad",
+      "returned": 2,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Visakhapatnam",
+      "returned": 0,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Kolkata",
+      "returned": 16,
+      "new_unique": 16
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Bhubaneswar",
+      "returned": 9,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Guwahati",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Patna",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Chandigarh",
+      "returned": 4,
+      "new_unique": 4
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Mohali",
+      "returned": 3,
+      "new_unique": 3
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Panchkula",
+      "returned": 1,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Ludhiana",
+      "returned": 2,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Amritsar",
+      "returned": 1,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Jalandhar",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Dehradun",
+      "returned": 3,
+      "new_unique": 3
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Lucknow",
+      "returned": 2,
+      "new_unique": 2
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Jaipur",
+      "returned": 1,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Udaipur",
+      "returned": 17,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Agra",
+      "returned": 1,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Kanpur",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Varanasi",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Shimla",
+      "returned": 13,
+      "new_unique": 4
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Ahmedabad",
+      "returned": 48,
+      "new_unique": 5
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Surat",
+      "returned": 4,
+      "new_unique": 1
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Vadodara",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Indore",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Bhopal",
+      "returned": 20,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Goa",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Chennai",
+      "returned": 0,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Coimbatore",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Kochi",
+      "returned": 1,
+      "new_unique": 0
+    },
+    {
+      "query": "Blue Tokai Coffee Roasters Thiruvananthapuram",
+      "returned": 0,
+      "new_unique": 0
+    }
+  ]
+}

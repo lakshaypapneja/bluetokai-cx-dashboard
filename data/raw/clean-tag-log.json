@@ -1,0 +1,22 @@
+{
+  "cleaned_at": "2026-12-08T09:52:00.037Z",
+  "raw_records": 5444,
+  "cleaned_reviews": 5441,
+  "reviews_with_text": 3672,
+  "reviews_rating_only": 1769,
+  "reviews_theme_tagged": 3672,
+  "non_english_text_reviews": 59,
+  "translated_text_reviews": 39,
+  "dropped": {
+    "duplicates": 3,
+    "error_rows": 0,
+    "invalid_stars": 0,
+    "unknown_cafe": 0
+  },
+  "tagging": {
+    "primary_method": "LLM (gemini-3.5-flash-lite)",
+    "llm_tagged_count": 990,
+    "keyword_fallback_count": 2682,
+    "llm_failed_batches": 60
+  }
+}

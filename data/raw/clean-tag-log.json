@@ -1,5 +1,5 @@
 {
-  "cleaned_at": "2026-12-08T09:52:00.037Z",
+  "cleaned_at": "2026-12-08T10:26:39.476Z",
   "raw_records": 5444,
   "cleaned_reviews": 5441,
   "reviews_with_text": 3672,
@@ -14,9 +14,9 @@
     "unknown_cafe": 0
   },
   "tagging": {
-    "primary_method": "LLM (gemini-3.5-flash-lite)",
-    "llm_tagged_count": 990,
-    "keyword_fallback_count": 2682,
-    "llm_failed_batches": 60
+    "primary_method": "Gemini LLM (gemini-3.1-flash-lite & gemini-3.5-flash-lite)",
+    "llm_tagged_count": 3672,
+    "keyword_fallback_count": 0,
+    "llm_failed_batches": 0
   }
 }

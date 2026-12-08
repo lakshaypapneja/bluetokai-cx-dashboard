@@ -15,7 +15,7 @@
     "language": "en",
     "text": "Best",
     "assigned_tags": [],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 3,
@@ -29,15 +29,15 @@
         "sentiment": "positive"
       },
       {
-        "theme": "staff behaviour",
+        "theme": "ambience/seating",
         "sentiment": "positive"
       },
       {
-        "theme": "noise",
+        "theme": "staff behaviour",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 4,
@@ -63,7 +63,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 5,
@@ -73,11 +73,11 @@
     "text": "Sonali was excellent in her service. I liked the latte and the coffee, very welcoming vibe.",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
+        "theme": "staff behaviour",
         "sentiment": "positive"
       },
       {
-        "theme": "staff behaviour",
+        "theme": "coffee quality",
         "sentiment": "positive"
       },
       {
@@ -85,7 +85,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 6,
@@ -99,7 +99,7 @@
         "sentiment": "negative"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 7,
@@ -117,19 +117,15 @@
         "sentiment": "positive"
       },
       {
-        "theme": "staff behaviour",
-        "sentiment": "positive"
-      },
-      {
         "theme": "ambience/seating",
         "sentiment": "positive"
       },
       {
-        "theme": "noise",
+        "theme": "staff behaviour",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 8,
@@ -139,31 +135,19 @@
     "text": "Horrible food after eating mushroom cream croissant my head started spinning. I was unable to stand , focus. MAKE good food and then send it to blue tokai. Don't send stale food. Ms pooja at blue tokai vasant kunj has been very courteous, kind welcoming. She was the one who had asked why am 8 not having the croissant. The food is not upto the mark. Priyanka charla. After eating my head started spinning. Not able to focus. What is going on What kind of food are you serving. Check the quality control of your food. HORRIBLE FOOD. It was only bun. No filling at all . What have you charged 256 rs for. When you are charging that kind of money. The fillings should be worth it. Your food is overpriced and is not worth it.",
     "assigned_tags": [
       {
-        "theme": "taste/freshness",
-        "sentiment": "negative"
-      },
-      {
         "theme": "food",
         "sentiment": "negative"
       },
       {
         "theme": "staff behaviour",
-        "sentiment": "negative"
+        "sentiment": "positive"
       },
       {
         "theme": "pricing/value",
         "sentiment": "negative"
-      },
-      {
-        "theme": "billing/payment",
-        "sentiment": "negative"
-      },
-      {
-        "theme": "wifi/work-friendliness",
-        "sentiment": "negative"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 9,
@@ -195,11 +179,19 @@
     "text": "Place is beautiful service was also nice mr.Vishal served very pretty coffee art 👌😄",
     "assigned_tags": [
       {
+        "theme": "ambience/seating",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
         "theme": "coffee quality",
-        "sentiment": "neutral"
+        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 11,
@@ -207,8 +199,13 @@
     "stars": 5,
     "language": "en",
     "text": "Must Try Macha",
-    "assigned_tags": [],
-    "tag_method": "keyword"
+    "assigned_tags": [
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 12,
@@ -284,9 +281,13 @@
       {
         "theme": "food",
         "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 17,
@@ -296,10 +297,6 @@
     "text": "Very good food and ambience. Must try hot chocolate and hazelnut croissant",
     "assigned_tags": [
       {
-        "theme": "taste/freshness",
-        "sentiment": "positive"
-      },
-      {
         "theme": "food",
         "sentiment": "positive"
       },
@@ -308,7 +305,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 18,
@@ -318,15 +315,11 @@
     "text": "Food was very delicious and the iced Latte was just amazing 🤩 and the ambience was quite which we liked a lot , the people working there are very kind i don't remember there names but the one named gaurav was very nice in his work he helped us with our order very nicely, the service was too good 😊",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "taste/freshness",
-        "sentiment": "positive"
-      },
-      {
         "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "coffee quality",
         "sentiment": "positive"
       },
       {
@@ -334,11 +327,15 @@
         "sentiment": "positive"
       },
       {
-        "theme": "wifi/work-friendliness",
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 19,
@@ -354,17 +351,9 @@
       {
         "theme": "service speed",
         "sentiment": "positive"
-      },
-      {
-        "theme": "packaging/online order",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "parking/location",
-        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 20,
@@ -378,7 +367,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 21,
@@ -396,7 +385,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.5-flash-lite"
   },
   {
     "sample_no": 22,
@@ -408,13 +397,9 @@
       {
         "theme": "coffee quality",
         "sentiment": "positive"
-      },
-      {
-        "theme": "taste/freshness",
-        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.5-flash-lite"
   },
   {
     "sample_no": 23,
@@ -422,8 +407,13 @@
     "stars": 5,
     "language": "fil",
     "text": "Sangita and Ayon were very good people.",
-    "assigned_tags": [],
-    "tag_method": "keyword"
+    "assigned_tags": [
+      {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 24,
@@ -437,15 +427,11 @@
         "sentiment": "negative"
       },
       {
-        "theme": "taste/freshness",
-        "sentiment": "negative"
-      },
-      {
         "theme": "pricing/value",
         "sentiment": "negative"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 25,
@@ -455,6 +441,10 @@
     "text": "Outstanding customer experience and one of the best coffee I had. Great ambience",
     "assigned_tags": [
       {
+        "theme": "staff behaviour",
+        "sentiment": "positive"
+      },
+      {
         "theme": "coffee quality",
         "sentiment": "positive"
       },
@@ -463,7 +453,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 26,
@@ -481,7 +471,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 27,
@@ -539,7 +529,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 30,
@@ -557,7 +547,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 31,
@@ -567,11 +557,15 @@
     "text": "Excellent service from Pratham and Vishal! They were both very helpful, friendly, and professional. I received exactly what I asked for, and everything went smoothly. Really happy with the experience. Highly recommended!",
     "assigned_tags": [
       {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
         "theme": "staff behaviour",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.5-flash-lite"
   },
   {
     "sample_no": 32,
@@ -589,7 +583,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 33,
@@ -599,43 +593,15 @@
     "text": "☕ **A Great Place to Sit and Unwind, with Good Coffee but Some Room for Improvement in Food!** I recently visited **Blue Tokai at Aurum Square** and had a fairly pleasant experience overall. What I liked the most about this outlet was the **seating and overall café atmosphere**. It’s a nice place to sit comfortably, have a cup of coffee, catch up with friends, have a casual meeting, or simply spend some relaxed time by yourself. The ambience has that familiar Blue Tokai feel—simple, modern, and comfortable without being overly flashy. One of the biggest positives for me was the **seating space**. It felt like a place where you could actually sit for some time rather than just quickly grab your coffee and leave. The setup makes it suitable for both casual conversations and spending some quiet time. If you’re looking for a café at Aurum Square where you can sit comfortably and enjoy your coffee at your own pace, this outlet is definitely worth considering. Coming to the **coffee**, I really liked it. The coffee was nicely prepared and had the quality and flavour I generally expect from Blue Tokai. It was enjoyable and probably the highlight of my visit. For someone who primarily visits cafés for coffee, this outlet does deliver on that front. The coffee was good enough to make me want to come back and try some of their other options on a future visit. For food, I decided to try the **Smoky Chicken Roll**. The roll itself sounded quite tempting, and I was looking forward to trying it. Unfortunately, this was where my experience was a little disappointing. The biggest issue was that the **roll was served cold and wasn’t warmed up**. A chicken roll is something I personally prefer to have warm, especially when it is meant to be a freshly served café snack. The temperature made quite a difference to the overall experience. Even if the ingredients and flavours are decent, having a roll served cold can take away from the enjoyment. I feel that simply warming it properly before serving would have made the dish much better. It would have been more appetising and would have complemented the smoky flavours of the chicken much better. That said, I wouldn’t consider the food experience enough to write off the outlet completely. The coffee was good, the seating was comfortable, and the ambience was pleasant. It could have simply been an issue with how my particular order was served that day. Hopefully, this is something the staff can pay a little more attention to, especially with items like wraps and rolls that are generally expected to be served warm. Overall, I would say **Blue Tokai Aurum Square is a nice café for coffee and spending some relaxed time**. The seating is one of its strongest points, and the coffee was definitely enjoyable. My only major disappointment was the Smoky Chicken Roll being served cold instead of warm. I would definitely be open to visiting again, particularly for the coffee and ambience, but on my next visit I would expect the food to be served at the right temperature. ⭐ **Overall Rating: 4/5** ☕ **Coffee:** 4.5/5 🍗 **Smoky Chicken Roll:** 3/5 🪑 **Seating:** 4.5/5 ✨ **Ambience:** 4/5 👍 **Overall Experience:** 4/5 **Verdict:** A comfortable spot at Aurum Square for good coffee and relaxed seating. The food could use a little more attention, particularly when it comes to serving temperature.",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "taste/freshness",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "food",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "staff behaviour",
-        "sentiment": "positive"
-      },
-      {
         "theme": "ambience/seating",
         "sentiment": "positive"
       },
       {
-        "theme": "noise",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "pricing/value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "packaging/online order",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "wifi/work-friendliness",
+        "theme": "coffee quality",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 34,
@@ -659,15 +625,15 @@
     "text": "Awesome energy, drinks, ambience. We made our insta reel too hahaha with friends who never make one.<br>Kuch tou baat hai unkind coffee mein.",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
+        "theme": "ambience/seating",
         "sentiment": "positive"
       },
       {
-        "theme": "ambience/seating",
+        "theme": "coffee quality",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 36,
@@ -751,8 +717,13 @@
     "stars": 5,
     "language": "en",
     "text": "Thank you blue tokai, we spent a good time with family and Suman sengupta serve us nicely thanks suman",
-    "assigned_tags": [],
-    "tag_method": "keyword"
+    "assigned_tags": [
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 41,
@@ -762,15 +733,11 @@
     "text": "Very tasty food and true Indian coffee, highly recommend! Nice experience and staff",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "taste/freshness",
-        "sentiment": "positive"
-      },
-      {
         "theme": "food",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "coffee quality",
         "sentiment": "positive"
       },
       {
@@ -778,7 +745,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 42,
@@ -788,11 +755,15 @@
     "text": "Thank you for your wonderful service and a great pour over, Gurprasad.",
     "assigned_tags": [
       {
+        "theme": "service speed",
+        "sentiment": "positive"
+      },
+      {
         "theme": "coffee quality",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.5-flash-lite"
   },
   {
     "sample_no": 43,
@@ -810,7 +781,7 @@
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 44,
@@ -822,9 +793,13 @@
       {
         "theme": "food",
         "sentiment": "positive"
+      },
+      {
+        "theme": "coffee quality",
+        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 45,
@@ -834,19 +809,15 @@
     "text": "Coffee lovers must visit place, Nice ambience..cooperative staff..highly recommended",
     "assigned_tags": [
       {
-        "theme": "coffee quality",
+        "theme": "ambience/seating",
         "sentiment": "positive"
       },
       {
         "theme": "staff behaviour",
         "sentiment": "positive"
-      },
-      {
-        "theme": "ambience/seating",
-        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 46,
@@ -856,11 +827,7 @@
     "text": "Really nice location, away from the usual Bangalore crowd and rush. A quiet, peaceful spot that’s perfect if you want to sit and get some work done. As always, the beverages were great, and the food was equally good with nice quality. Definitely a place I’d visit again.",
     "assigned_tags": [
       {
-        "theme": "food",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "noise",
+        "theme": "parking/location",
         "sentiment": "positive"
       },
       {
@@ -868,11 +835,15 @@
         "sentiment": "positive"
       },
       {
-        "theme": "parking/location",
+        "theme": "coffee quality",
+        "sentiment": "positive"
+      },
+      {
+        "theme": "food",
         "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.1-flash-lite"
   },
   {
     "sample_no": 47,
@@ -906,8 +877,13 @@
     "stars": 5,
     "language": "en",
     "text": "Good service",
-    "assigned_tags": [],
-    "tag_method": "keyword"
+    "assigned_tags": [
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
+      }
+    ],
+    "tag_method": "llm:gemini-3.5-flash-lite"
   },
   {
     "sample_no": 49,
@@ -937,8 +913,12 @@
       {
         "theme": "food",
         "sentiment": "positive"
+      },
+      {
+        "theme": "service speed",
+        "sentiment": "positive"
       }
     ],
-    "tag_method": "keyword"
+    "tag_method": "llm:gemini-3.5-flash-lite"
   }
 ]

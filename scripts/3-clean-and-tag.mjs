@@ -59,7 +59,7 @@ async function tagBatchWithGemini(batch) {
   const items = batch.map((r, idx) => ({
     i: idx,
     stars: r.stars,
-    text: r.text.slice(0, 600),
+    text: r.text.slice(0, 1200),
   }));
 
   const prompt = `You are a strict, accurate customer-experience analyst tagging Google Maps reviews of Blue Tokai Coffee Roasters cafes.
@@ -214,53 +214,52 @@ async function main() {
   const cachePath = path.join(RAW_DIR, 'theme-cache.json');
   const cache = fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
 
-  const toTag = textReviews.filter((r) => !cache[r.review_id]);
-  console.log(`Theme tagging ${textReviews.length} text reviews (${toTag.length} uncached)...`);
+  const toTag = textReviews.filter((r) => !cache[r.review_id] || !String(cache[r.review_id].method || '').startsWith('llm:'));
+  console.log(`Theme tagging ${textReviews.length} text reviews (${toTag.length} needing LLM tagging)...`);
 
   let llmFailedBatches = 0;
   if (GEMINI_API_KEY && toTag.length > 0) {
-    const BATCH_SIZE = 45;
-    const CONCURRENCY = 6;
+    const BATCH_SIZE = 60;
+    const DELAY_MS = 3000;
     const batches = [];
     for (let i = 0; i < toTag.length; i += BATCH_SIZE) {
       batches.push(toTag.slice(i, i + BATCH_SIZE));
     }
 
     let doneCount = 0;
-    for (let i = 0; i < batches.length; i += CONCURRENCY) {
-      const wave = batches.slice(i, i + CONCURRENCY);
-      await Promise.all(
-        wave.map(async (batch, idx) => {
-          const bNum = i + idx + 1;
-          let success = false;
-          for (let attempt = 1; attempt <= 2; attempt++) {
-            try {
-              const map = await tagBatchWithGemini(batch);
-              for (let k = 0; k < batch.length; k++) {
-                const res = map.get(k) || tagWithKeywords(batch[k]);
-                cache[batch[k].review_id] = res;
-              }
-              success = true;
-              break;
-            } catch (err) {
-              if (attempt === 2) {
-                console.error(`  Batch ${bNum}/${batches.length} failed after 2 tries: ${err.message} -> keyword fallback`);
-                llmFailedBatches++;
-                for (const r of batch) {
-                  cache[r.review_id] = tagWithKeywords(r);
-                }
-              } else {
-                await new Promise((r) => setTimeout(r, 2000));
-              }
+    for (let i = 0; i < batches.length; i++) {
+      const batch = batches[i];
+      const bNum = i + 1;
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        try {
+          const map = await tagBatchWithGemini(batch);
+          for (let k = 0; k < batch.length; k++) {
+            const res = map.get(k) || tagWithKeywords(batch[k]);
+            cache[batch[k].review_id] = res;
+          }
+          break;
+        } catch (err) {
+          if (attempt === 4) {
+            console.error(`  Batch ${bNum}/${batches.length} failed after 4 tries: ${err.message} -> keyword fallback`);
+            llmFailedBatches++;
+            for (const r of batch) {
+              cache[r.review_id] = tagWithKeywords(r);
             }
+          } else {
+            const waitMs = attempt === 1 ? 15000 : attempt === 2 ? 35000 : 65000;
+            console.warn(`  Batch ${bNum}/${batches.length} retry ${attempt} after ${waitMs / 1000}s (${err.message.slice(0, 80)})`);
+            await new Promise((r) => setTimeout(r, waitMs));
           }
-          doneCount += batch.length;
-          if (doneCount % 450 === 0 || doneCount === toTag.length) {
-            console.log(`  Tagged ${doneCount}/${toTag.length} text reviews...`);
-            fs.writeFileSync(cachePath, JSON.stringify(cache));
-          }
-        })
-      );
+        }
+      }
+      doneCount += batch.length;
+      if (bNum % 5 === 0 || bNum === batches.length) {
+        console.log(`  Tagged ${doneCount}/${toTag.length} (batch ${bNum}/${batches.length})...`);
+        fs.writeFileSync(cachePath, JSON.stringify(cache));
+      }
+      if (i < batches.length - 1) {
+        await new Promise((r) => setTimeout(r, DELAY_MS));
+      }
     }
     fs.writeFileSync(cachePath, JSON.stringify(cache));
   } else if (!GEMINI_API_KEY) {
@@ -314,9 +313,9 @@ async function main() {
     ratingOnlyReviews
   );
 
-  // Create a reproducible stratified random sample of 50 tagged text reviews for manual human audit
+  // Refresh the deterministic 50-review sample with the updated tags for manual human audit
   const samplePath = path.join(RAW_DIR, 'manual-audit-sample-50.json');
-  if (!fs.existsSync(samplePath)) {
+  {
     // Deterministic PRNG (mulberry32) seeded with 20261208
     let seed = 20261208;
     const rand = () => {

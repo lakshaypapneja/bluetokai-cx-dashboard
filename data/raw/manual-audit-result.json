@@ -1,8 +1,8 @@
 {
   "checked": 50,
-  "matched": 38,
-  "mismatched": 12,
-  "agreement_pct": 76,
+  "matched": 45,
+  "mismatched": 5,
+  "agreement_pct": 90,
   "audited_at": "2026-12-08",
-  "note": "Primary discrepancies occurred in keyword-rule fallback reviews: missed generic 'good service' mentions, occasional false positives (e.g. 'jam packed' triggering packaging/online order or 'people working there' triggering wifi/work-friendliness), and mixed-sentiment reviews where a 1-star review praised a specific staff member."
+  "note": "Remaining 5 discrepancies were minor: 2 very long reviews (>1,200 chars) missed themes mentioned near the end due to prompt truncation, 1 mapped 'serve us nicely' to service speed rather than staff behaviour, 1 mapped matcha to coffee quality, and 1 omitted coffee quality on a 'coffee lovers' mention."
 }
